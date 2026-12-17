@@ -1,0 +1,37 @@
+import LaptopMockup from './LaptopMockup'
+import { OakwoodDesktop, OakwoodMobile } from './OakwoodSite'
+import { ArrowRight } from './Icons'
+import './WebsiteShowcase.css'
+
+export default function WebsiteShowcase() {
+  return (
+    <section className="webs" id="websites" aria-labelledby="webs-title">
+      <div className="webs__inner">
+        <div className="webs__copy">
+          <p className="eyebrow">Bespoke Dealer Websites</p>
+          <h2 id="webs-title" className="section-title webs__title">
+            A dealership website designed around your brand.
+          </h2>
+          <p className="webs__text">
+            Stand out online with a custom-designed website that showcases your stock, builds trust and generates more
+            enquiries — fully connected to your DealerOps DMS.
+          </p>
+          <a href="#websites-examples" className="arrow-link">
+            View Website Examples <ArrowRight />
+          </a>
+        </div>
+
+        <div className="webs__devices" id="websites-examples">
+          <LaptopMockup className="webs__laptop">
+            <OakwoodDesktop />
+          </LaptopMockup>
+          <div className="phone webs__phone">
+            <div className="phone__screen">
+              <OakwoodMobile />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

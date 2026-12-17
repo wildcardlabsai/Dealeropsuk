@@ -1,0 +1,140 @@
+.webs {
+  position: relative;
+  background:
+    radial-gradient(70% 120% at 70% 60%, #f6f9fc 0%, rgba(246, 249, 252, 0) 70%),
+    linear-gradient(180deg, #e9eff5 0%, #eef3f8 100%);
+  overflow: hidden;
+}
+.webs__inner {
+  position: relative;
+  max-width: calc(1024 * var(--u));
+  height: calc(267 * var(--u));
+  margin: 0 auto;
+}
+.webs__copy {
+  position: absolute;
+  left: calc(62 * var(--u));
+  top: calc(23 * var(--u));
+  width: calc(380 * var(--u));
+}
+.webs__title {
+  margin-top: calc(12 * var(--u));
+  font-size: calc(28.5 * var(--u));
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+.webs__text {
+  margin-top: calc(14 * var(--u));
+  font-size: calc(13.2 * var(--u));
+  line-height: 1.38;
+  color: #1d2834;
+  max-width: calc(360 * var(--u));
+}
+.webs .arrow-link {
+  margin-top: calc(22 * var(--u));
+}
+.webs__devices {
+  position: absolute;
+  left: calc(440 * var(--u));
+  top: calc(23 * var(--u));
+  width: calc(540 * var(--u));
+  height: calc(250 * var(--u));
+}
+.webs__laptop {
+  width: calc(470 * var(--u));
+}
+.webs__laptop .laptop__lid {
+  width: 88%;
+  padding: 1.3% 1.3% 1.8%;
+  border-radius: 1.6% / 3%;
+}
+.webs__laptop .laptop__screen {
+  aspect-ratio: 1.86;
+}
+.webs__laptop .laptop__base {
+  padding-bottom: 2.2%;
+}
+.phone {
+  position: relative;
+  aspect-ratio: 9 / 16.4;
+  padding: calc(5 * var(--u));
+  border-radius: 14% / 7.4%;
+  background: linear-gradient(145deg, #3d4650, #11161c 30%, #0a0e12 70%, #2a3139);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.18),
+    0 24px 40px -10px rgba(6, 21, 34, 0.55),
+    0 8px 16px rgba(6, 21, 34, 0.25);
+}
+.phone::before {
+  /* dynamic island */
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: 6.2%;
+  left: 50%;
+  width: 28%;
+  height: 2.6%;
+  transform: translateX(-50%);
+  border-radius: 99px;
+  background: #05080b;
+}
+.phone__screen {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 10% / 5.2%;
+  overflow: hidden;
+  background: #fff;
+}
+.webs__phone {
+  position: absolute;
+  left: calc(430 * var(--u));
+  top: calc(49 * var(--u));
+  width: calc(105 * var(--u));
+}
+
+@media (max-width: 1023px) {
+  .webs__inner {
+    height: auto;
+    padding: 56px 20px 48px;
+  }
+  .webs__copy {
+    position: static;
+    width: auto;
+    max-width: 620px;
+  }
+  .webs__title {
+    margin-top: 14px;
+    font-size: clamp(28px, 5.6vw, 38px);
+  }
+  .webs__text {
+    font-size: 16px;
+    line-height: 1.55;
+    max-width: 560px;
+    margin-top: 16px;
+  }
+  .webs .arrow-link {
+    margin-top: 22px;
+  }
+  .webs__devices {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin: 40px auto 0;
+  }
+  .webs__laptop {
+    width: 86%;
+  }
+  .webs__phone {
+    left: auto;
+    right: 0;
+    top: 16%;
+    width: 21%;
+    min-width: 84px;
+    padding: 5px;
+  }
+}

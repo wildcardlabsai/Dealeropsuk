@@ -1,0 +1,114 @@
+.fstrip {
+  background: #fff;
+}
+.fstrip__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  max-width: calc(1024 * var(--u));
+  min-height: calc(135 * var(--u));
+  margin: 0 auto;
+  padding: calc(20 * var(--u)) calc(36 * var(--u)) 0 calc(11 * var(--u));
+}
+.fstrip__item {
+  position: relative;
+  padding: 0 calc(20 * var(--u)) 0 calc(58 * var(--u) - 11 * var(--u));
+}
+.fstrip__item + .fstrip__item {
+  padding-left: calc(34 * var(--u));
+}
+.fstrip__item + .fstrip__item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: calc(88 * var(--u));
+  width: 1px;
+  background: #e3e8ee;
+}
+.fstrip__icon {
+  width: calc(33 * var(--u));
+  height: calc(33 * var(--u));
+  color: var(--charcoal);
+  stroke-width: 1.5;
+}
+.fstrip__item h3 {
+  margin-top: calc(6 * var(--u));
+  font-size: calc(15.5 * var(--u));
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  color: var(--charcoal);
+}
+.fstrip__item p {
+  margin-top: calc(6 * var(--u));
+  font-size: calc(11 * var(--u));
+  line-height: 1.42;
+  color: #2c3846;
+  max-width: calc(185 * var(--u));
+}
+
+@media (max-width: 1023px) {
+  .fstrip__grid {
+    height: auto;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding: 12px 20px;
+  }
+  .fstrip__item,
+  .fstrip__item + .fstrip__item {
+    padding: 24px 18px 24px 0;
+  }
+  .fstrip__item:nth-child(even) {
+    padding-left: 22px;
+  }
+  .fstrip__item + .fstrip__item::before {
+    display: none;
+  }
+  .fstrip__item:nth-child(even)::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 24px;
+    bottom: 24px;
+    width: 1px;
+    background: #e3e8ee;
+  }
+  .fstrip__item:nth-child(n + 3) {
+    border-top: 1px solid #e3e8ee;
+  }
+  .fstrip__icon {
+    width: 36px;
+    height: 36px;
+  }
+  .fstrip__item h3 {
+    font-size: 17px;
+  }
+  .fstrip__item p {
+    font-size: 14px;
+    max-width: none;
+  }
+}
+@media (max-width: 559px) {
+  .fstrip__grid {
+    grid-template-columns: 1fr;
+  }
+  .fstrip__item,
+  .fstrip__item + .fstrip__item,
+  .fstrip__item:nth-child(even) {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    column-gap: 16px;
+    padding: 20px 0;
+  }
+  .fstrip__item:nth-child(even)::after {
+    display: none;
+  }
+  .fstrip__item + .fstrip__item {
+    border-top: 1px solid #e3e8ee;
+  }
+  .fstrip__icon {
+    grid-row: span 2;
+  }
+  .fstrip__item h3 {
+    margin-top: 2px;
+  }
+}

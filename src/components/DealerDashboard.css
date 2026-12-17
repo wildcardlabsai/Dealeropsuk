@@ -1,0 +1,200 @@
+/* Design canvas: 760 x 475 "design px"; 1em = 10 design px */
+.dd {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  overflow: hidden;
+  background: #0a1521;
+  color: #e9f1f8;
+  font-family: var(--font);
+  font-size: calc(100cqw / 68);
+  line-height: 1.2;
+  text-align: left;
+}
+@supports not (font-size: 1cqw) {
+  .dd { font-size: 6px; }
+}
+.dd-side {
+  width: 13.6em;
+  flex: none;
+  padding: 1.8em 1.2em;
+  background: #0c1824;
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+.dd-side__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  font-weight: 700;
+  font-size: 1.45em;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.6em 0.3em;
+}
+.dd-side__mark {
+  width: 1.3em;
+  height: auto;
+}
+.dd-side li {
+  display: flex;
+  align-items: center;
+  gap: 0.9em;
+  height: 2.9em;
+  padding: 0 1em;
+  margin-bottom: 0.3em;
+  border-radius: 0.5em;
+  font-size: 1.12em;
+  font-weight: 500;
+  color: #a9b7c6;
+}
+.dd-side li svg {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+}
+.dd-side li.is-active {
+  background: #0b8fdc;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 0.4em 1.2em rgba(7, 156, 235, 0.35);
+}
+.dd-main {
+  flex: 1;
+  min-width: 0;
+  padding: 1.3em 2em 1.2em;
+  display: flex;
+  flex-direction: column;
+}
+.dd-top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.8em;
+  font-size: 1em;
+  color: #c9d5e1;
+}
+.dd-top__avatar {
+  display: grid;
+  place-items: center;
+  width: 2.4em;
+  height: 2.4em;
+  border-radius: 50%;
+  background: #079ceb;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85em;
+}
+.dd-hello {
+  font-size: 2em;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: -0.4em 0 0.8em;
+}
+.dd-kpis {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1.15fr;
+  gap: 1.1em;
+  margin-bottom: 1.1em;
+}
+.dd-kpi {
+  padding: 1em 1.2em;
+  border-radius: 0.6em;
+  background: #13212f;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.dd-kpi b {
+  display: block;
+  font-size: 2.3em;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.3em;
+}
+.dd-kpi span {
+  font-size: 1.05em;
+  color: #c3cfdb;
+}
+.dd-card {
+  border-radius: 0.6em;
+  background: #101d2a;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 1.1em 1.4em;
+}
+.dd-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2em;
+  font-weight: 600;
+}
+.dd-card__head small {
+  font-size: 0.8em;
+  font-weight: 500;
+  color: #6ec7f7;
+}
+.dd-card__head small i {
+  font-style: normal;
+}
+.dd-chart {
+  margin-bottom: 1em;
+}
+.dd-chart__body {
+  display: flex;
+  gap: 0.8em;
+  height: 7.6em;
+  margin-top: 0.6em;
+}
+.dd-chart__axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 0.8em;
+  color: #6f8295;
+}
+.dd-chart__svg {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+}
+.dd-stock {
+  flex: 1;
+  padding-bottom: 0.4em;
+}
+.dd-stock .dd-card__head {
+  margin-bottom: 0.5em;
+}
+.dd-row {
+  display: grid;
+  grid-template-columns: 5.2em 1fr 7em 4.6em;
+  align-items: center;
+  gap: 1.2em;
+  padding: 0.45em 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+.dd-row img {
+  width: 5.2em;
+  height: 3.2em;
+  object-fit: cover;
+  border-radius: 0.35em;
+}
+.dd-row__name b {
+  display: block;
+  font-size: 1.12em;
+  font-weight: 600;
+}
+.dd-row__name span {
+  font-size: 0.95em;
+  color: #b4c2d0;
+}
+.dd-row__price {
+  font-size: 1.2em;
+  font-weight: 600;
+  text-align: right;
+}
+.dd-row__status {
+  justify-self: end;
+  padding: 0.35em 1em;
+  border-radius: 0.35em;
+  background: rgba(34, 197, 94, 0.16);
+  color: #4ade80;
+  font-size: 0.9em;
+  font-weight: 700;
+}

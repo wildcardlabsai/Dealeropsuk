@@ -1,0 +1,198 @@
+/* Desktop dealer site: design canvas 760px wide; 1em = 10 design px */
+.ow {
+  position: absolute;
+  inset: 0;
+  font-size: calc(100cqw / 70);
+  color: #fff;
+  background: #2a333c;
+  overflow: hidden;
+  text-align: left;
+}
+.ow__backdrop {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  object-fit: cover;
+  object-position: 50% 0%;
+  filter: blur(6px) brightness(0.85) saturate(0.8);
+}
+.ow__bg {
+  position: absolute;
+  right: -2%;
+  bottom: -6%;
+  width: 70%;
+  height: auto;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 26%), linear-gradient(180deg, transparent 0%, #000 22%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 26%), linear-gradient(180deg, transparent 0%, #000 22%);
+  mask-composite: intersect;
+}
+.ow__shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(10, 16, 22, 0.94) 0%, rgba(10, 16, 22, 0.9) 13%, rgba(10, 16, 22, 0.15) 26%, rgba(10, 16, 22, 0) 60%),
+    linear-gradient(90deg, rgba(14, 20, 26, 0.72) 0%, rgba(14, 20, 26, 0.35) 38%, rgba(14, 20, 26, 0) 55%);
+}
+.ow__nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 6.4em;
+  padding: 0 3.6em 0 3.6em;
+}
+.ow__brand {
+  font-size: 1.9em;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+.ow__nav ul {
+  display: flex;
+  gap: 2.6em;
+  font-size: 1.05em;
+  font-weight: 500;
+}
+.ow__hero {
+  position: relative;
+  padding: 6.6em 0 0 3.6em;
+}
+.ow__hero h4 {
+  margin: 0;
+  font-size: 3.6em;
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.ow__hero p {
+  margin-top: 1.3em;
+  font-size: 1.25em;
+  line-height: 1.5;
+  color: #e9eef3;
+}
+.ow__btns {
+  display: flex;
+  gap: 1.4em;
+  margin-top: 2.8em;
+}
+.ow__btn {
+  display: inline-flex;
+  align-items: center;
+  height: 3.6em;
+  padding: 0 1.8em;
+  border: 1.5px solid #fff;
+  border-radius: 0.35em;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.ow__btn--solid {
+  background: #fff;
+  color: #101a26;
+}
+
+/* Mobile dealer site: canvas 200px wide; 1em = 10 design px */
+.owm {
+  position: absolute;
+  inset: 0;
+  font-size: calc(100cqw / 14);
+  background: #f3f5f8;
+  color: #101a26;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+.owm__status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 2.6em;
+  padding: 0 1.8em;
+  background: #fff;
+  font-size: 0.85em;
+  font-weight: 700;
+}
+.owm__sig {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 0.15em;
+}
+.owm__sig i {
+  width: 0.28em;
+  background: #101a26;
+  border-radius: 1px;
+}
+.owm__sig i:nth-child(1) { height: 0.4em; }
+.owm__sig i:nth-child(2) { height: 0.6em; }
+.owm__sig i:nth-child(3) { height: 0.8em; }
+.owm__sig b {
+  margin-left: 0.3em;
+  width: 1.5em;
+  height: 0.75em;
+  border: 1px solid #101a26;
+  border-radius: 0.2em;
+  background: linear-gradient(90deg, #101a26 70%, transparent 70%);
+}
+.owm__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 3.6em;
+  padding: 0 1.2em;
+  background: #fff;
+  border-bottom: 1px solid #e5e9ee;
+  font-size: 0.95em;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.owm__nav span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.owm__img {
+  width: 100%;
+  height: 8.4em;
+  object-fit: cover;
+  object-position: 50% 55%;
+  background: #cfd6de;
+}
+.owm__card {
+  margin: 1.2em 0.9em 0;
+  padding: 1.1em 1.1em 0.6em;
+  background: #fff;
+  border-radius: 0.6em;
+  box-shadow: 0 0.2em 0.8em rgba(16, 26, 38, 0.08);
+  flex: 1;
+}
+.owm__card b {
+  display: block;
+  font-size: 1.15em;
+}
+.owm__card span {
+  display: block;
+  margin-top: 0.2em;
+  font-size: 0.85em;
+  color: #5a6776;
+}
+.owm__price {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.4em;
+  padding-top: 0.9em;
+  border-top: 1px solid #edf0f3;
+  font-size: 1.1em;
+  font-weight: 700;
+}
+.owm__price i {
+  font-style: normal;
+  color: #9aa6b3;
+}
+.owm__bar {
+  height: 0.35em;
+  width: 36%;
+  margin: 1.2em auto 0.8em;
+  border-radius: 1em;
+  background: #101a26;
+}
