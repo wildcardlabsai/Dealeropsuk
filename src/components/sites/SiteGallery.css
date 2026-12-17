@@ -1,0 +1,89 @@
+.sgal__tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 2rem;
+}
+.sgal__tab {
+  display: block;
+  padding: 0.9rem 1rem 1rem 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: none;
+  text-align: left;
+  color: var(--text);
+}
+.sgal__tab small {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--blue);
+  letter-spacing: 0.08em;
+}
+.sgal__tab b {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 1.05rem;
+}
+.sgal__tab span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.sgal__tab:hover b {
+  color: var(--blue);
+}
+.sgal__tab.is-active {
+  border-bottom-color: var(--blue);
+}
+.sgal__panel {
+  animation: pprev-in 0.35s ease;
+}
+.sgal__caption {
+  margin: 1.4rem 0 0;
+  max-width: 46rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.sgal__caption b {
+  color: var(--text);
+}
+.sgal__fict {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.78rem;
+  font-style: italic;
+}
+.sgal--dark .sgal__tabs {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+.sgal--dark .sgal__tab,
+.sgal--dark .sgal__caption b {
+  color: #fff;
+}
+.sgal--dark .sgal__tab span,
+.sgal--dark .sgal__caption {
+  color: #9fb2c6;
+}
+@keyframes pprev-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@media (max-width: 699px) {
+  .sgal__tabs {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .sgal__tab {
+    flex: none;
+    padding-right: 1.4rem;
+  }
+  .sgal__tab span {
+    display: none;
+  }
+}

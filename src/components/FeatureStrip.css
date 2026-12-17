@@ -112,3 +112,11 @@
     margin-top: 2px;
   }
 }
+.fstrip__item h3 a:hover {
+  color: var(--blue-600);
+}
+.fstrip__item h3 a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}

@@ -1,0 +1,66 @@
+.nf {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(50% 60% at 85% 100%, rgba(7, 156, 235, 0.35), rgba(7, 156, 235, 0) 70%),
+    linear-gradient(180deg, #061522, #071827);
+}
+.nf__inner {
+  position: relative;
+  padding-top: 5rem;
+  padding-bottom: 6rem;
+}
+.nf__code {
+  position: absolute;
+  right: var(--gutter);
+  bottom: -2.5rem;
+  margin: 0;
+  font-size: 16rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.06em;
+  color: rgba(255, 255, 255, 0.05);
+  pointer-events: none;
+}
+.nf h1 {
+  margin: 1rem 0;
+  font-size: 2.8rem;
+  letter-spacing: -0.04em;
+}
+.nf__lead {
+  max-width: 32rem;
+  font-size: 1.04rem;
+  line-height: 1.6;
+  color: #d4dfea;
+}
+.nf__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+.nf__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.6rem;
+  margin: 2.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.nf__links a {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #9fd8f8;
+}
+.nf__links a:hover {
+  color: #fff;
+}
+@media (max-width: 639px) {
+  .nf h1 {
+    font-size: 2rem;
+  }
+  .nf__code {
+    font-size: 9rem;
+  }
+}

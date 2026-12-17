@@ -1,0 +1,133 @@
+.wcert-wrap {
+  margin: 0;
+}
+.wcert {
+  container-type: inline-size;
+  aspect-ratio: 1 / 1.3;
+  max-width: 100%;
+  background: #fff;
+  border-radius: 0.35rem;
+  box-shadow: 0 1.5rem 3.5rem -1rem rgba(6, 21, 34, 0.35), 0 0 0 1px rgba(16, 26, 38, 0.06);
+  overflow: hidden;
+}
+.wcert__inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 6.5cqw 7cqw 5.5cqw;
+  font-size: 2.7cqw;
+  color: #1c2733;
+  border-top: 1.6cqw solid #1f4d3a;
+  background:
+    radial-gradient(60% 40% at 100% 0%, rgba(31, 77, 58, 0.06), transparent 70%),
+    #fff;
+}
+.wcert__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 1em;
+  border-bottom: 1px solid #e3e7ea;
+}
+.wcert__brand {
+  display: block;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.75em;
+  color: #1f4d3a;
+}
+.wcert__head small {
+  font-size: 0.85em;
+  color: #6b7785;
+}
+.wcert__ref {
+  text-align: right;
+}
+.wcert__ref b {
+  display: block;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 1.1em;
+}
+.wcert__title {
+  margin-top: 1.1em;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2.15em;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.wcert__pkg {
+  margin-top: 0.3em;
+  font-size: 1em;
+  font-weight: 600;
+  color: #1f4d3a;
+}
+.wcert__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9em 1.4em;
+  margin-top: 1.4em;
+  padding: 1.1em 1.2em;
+  border-radius: 0.4em;
+  background: #f4f7f5;
+}
+.wcert__grid small,
+.wcert h4 {
+  display: block;
+  font-size: 0.8em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7785;
+  margin: 0;
+}
+.wcert__grid b {
+  font-size: 1.02em;
+}
+.wcert__cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4em;
+  margin-top: 1.4em;
+}
+.wcert ul {
+  margin-top: 0.5em;
+  display: grid;
+  gap: 0.35em;
+}
+.wcert li {
+  padding-left: 1em;
+  position: relative;
+  font-size: 0.95em;
+}
+.wcert li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 0.4em;
+  height: 0.4em;
+  border-radius: 50%;
+  background: #1f4d3a;
+}
+.wcert__legal {
+  margin-top: auto;
+  padding-top: 1em;
+  font-size: 0.82em;
+  line-height: 1.45;
+  color: #55616e;
+}
+.wcert__foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 1em;
+  padding-top: 0.9em;
+  border-top: 1px solid #e3e7ea;
+  font-size: 0.85em;
+  color: #6b7785;
+}
+.wcert__sig {
+  padding-top: 1.6em;
+  min-width: 11em;
+  border-top: 1px solid #9aa5b0;
+  text-align: center;
+}

@@ -1,0 +1,90 @@
+.pprev__body {
+  display: grid;
+  grid-template-columns: 15.5rem 1fr;
+  gap: 2.5rem;
+  margin-top: 2.75rem;
+  align-items: start;
+}
+.pprev__tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.pprev__tab {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 0;
+  border-left: 2px solid rgba(255, 255, 255, 0.12);
+  background: transparent;
+  color: #fff;
+  text-align: left;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.pprev__tab b {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.pprev__tab small {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: #8ea2b6;
+}
+.pprev__tab:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+.pprev__tab.is-active {
+  border-left-color: var(--blue);
+  background: linear-gradient(90deg, rgba(7, 156, 235, 0.16), rgba(7, 156, 235, 0));
+}
+.pprev__tab.is-active small {
+  color: #c6d3e0;
+}
+.pprev__more {
+  margin: 1.2rem 0 0 1rem;
+  font-size: 0.85rem;
+  align-self: flex-start;
+}
+.pprev__panel {
+  min-width: 0;
+  animation: pprev-in 0.35s ease;
+}
+@keyframes pprev-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@media (max-width: 1023px) {
+  .pprev__body {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .pprev__tabs {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 0.5rem;
+    padding-bottom: 0.4rem;
+    scrollbar-width: none;
+  }
+  .pprev__tab {
+    flex: none;
+    width: auto;
+    padding: 0.65rem 1rem;
+    border-left: 0;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, 0.06);
+  }
+  .pprev__tab small {
+    display: none;
+  }
+  .pprev__tab.is-active {
+    background: var(--blue);
+  }
+  .pprev__more {
+    display: none;
+  }
+}

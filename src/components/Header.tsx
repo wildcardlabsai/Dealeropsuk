@@ -1,14 +1,20 @@
 import { useEffect, useState } from 'react'
 import Logo from './Logo'
 import { ArrowRight, ChevronDown, Close, Menu } from './Icons'
-import { nav } from '../config/site'
-import { openDemo } from './demo'
+import { nav } from '../content/nav'
+import { appLoginUrl } from '../config/site'
+import { Link } from '../router/router'
+import { usePath } from '../router/nav'
 import './Header.css'
 
+const loginHref = appLoginUrl || '/contact?enquiry=support'
+
 export default function Header() {
+  const path = usePath()
   const [open, setOpen] = useState(false)
   const [expanded, setExpanded] = useState<string | null>(null)
   const [scrolled, setScrolled] = useState(false)
+  const [closedFor, setClosedFor] = useState<string | null>(null)
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8)
@@ -16,6 +22,18 @@ export default function Header() {
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
+
+  // close menus when the route changes
+  const [prevPath, setPrevPath] = useState(path)
+  if (path !== prevPath) {
+    setPrevPath(path)
+    setOpen(false)
+    setExpanded(null)
+    setClosedFor(path)
+  }
+  useEffect(() => {
+    ;(document.activeElement as HTMLElement | null)?.blur?.()
+  }, [path])
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : ''
@@ -32,31 +50,46 @@ export default function Header() {
     return () => mq.removeEventListener('change', onChange)
   }, [])
 
-  const close = () => setOpen(false)
+  const isActive = (to: string) => (to === '/' ? path === '/' : path === to || path.startsWith(to + '/'))
+  const groupActive = (item: (typeof nav)[number]) =>
+    isActive(item.to) || !!item.children?.some((c) => isActive(c.to.split('#')[0]))
 
   return (
     <header className={`header${scrolled ? ' header--scrolled' : ''}${open ? ' header--open' : ''}`}>
       <div className="header__inner">
-        <a href="#top" className="header__logo" aria-label="DealerOps home" onClick={close}>
+        <Link to="/" className="header__logo" aria-label="DealerOps home">
           <Logo />
-        </a>
+        </Link>
 
         <nav className="header__nav" aria-label="Main">
-          <ul className="header__menu">
+          <ul className="header__menu" onMouseLeave={() => setClosedFor(null)}>
             {nav.map((item) => (
-              <li key={item.label} className={`header__item${item.children ? ' has-children' : ''}`}>
-                <a href={item.href} className="header__link">
+              <li
+                key={item.label}
+                className={`header__item${item.children ? ' has-children' : ''}${closedFor === path && item.children ? ' is-suppressed' : ''}`}
+                onMouseEnter={() => setClosedFor(null)}
+              >
+                <Link
+                  to={item.to}
+                  className={`header__link${groupActive(item) ? ' is-active' : ''}`}
+                  aria-current={path === item.to ? 'page' : undefined}
+                >
                   {item.label}
                   {item.children && <ChevronDown className="header__chev" />}
-                </a>
+                </Link>
                 {item.children && (
-                  <ul className="header__dropdown">
-                    {item.children.map((c) => (
-                      <li key={c.label}>
-                        <a href={c.href}>{c.label}</a>
-                      </li>
-                    ))}
-                  </ul>
+                  <div className={`header__dropdown${item.children.some((c) => c.text) ? ' header__dropdown--rich' : ''}`}>
+                    <ul>
+                      {item.children.map((c) => (
+                        <li key={c.label}>
+                          <Link to={c.to} aria-current={path === c.to ? 'page' : undefined}>
+                            <b>{c.label}</b>
+                            {c.text && <small>{c.text}</small>}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 )}
               </li>
             ))}
@@ -64,12 +97,12 @@ export default function Header() {
         </nav>
 
         <div className="header__actions">
-          <a href="#login" className="header__login">
+          <Link to={loginHref} className="header__login">
             Log in
-          </a>
-          <a href="#demo" className="btn btn--primary header__demo" onClick={openDemo}>
+          </Link>
+          <Link to="/book-a-demo" className="btn btn--primary header__demo">
             Book a Demo <ArrowRight />
-          </a>
+          </Link>
         </div>
 
         <button
@@ -86,6 +119,11 @@ export default function Header() {
 
       <div id="mobile-menu" className="mobile-menu" hidden={!open}>
         <ul>
+          <li>
+            <Link to="/" className="mobile-menu__link">
+              Home
+            </Link>
+          </li>
           {nav.map((item) => (
             <li key={item.label}>
               {item.children ? (
@@ -103,36 +141,27 @@ export default function Header() {
                     <ul className="mobile-menu__sub">
                       {item.children.map((c) => (
                         <li key={c.label}>
-                          <a href={c.href} onClick={close}>
-                            {c.label}
-                          </a>
+                          <Link to={c.to}>{c.label}</Link>
                         </li>
                       ))}
                     </ul>
                   )}
                 </>
               ) : (
-                <a href={item.href} className="mobile-menu__link" onClick={close}>
+                <Link to={item.to} className="mobile-menu__link">
                   {item.label}
-                </a>
+                </Link>
               )}
             </li>
           ))}
         </ul>
         <div className="mobile-menu__actions">
-          <a href="#login" className="btn btn--outline" onClick={close}>
+          <Link to={loginHref} className="btn btn--outline">
             Log in
-          </a>
-          <a
-            href="#demo"
-            className="btn btn--primary"
-            onClick={(e) => {
-              close()
-              openDemo(e)
-            }}
-          >
+          </Link>
+          <Link to="/book-a-demo" className="btn btn--primary">
             Book a Demo <ArrowRight />
-          </a>
+          </Link>
         </div>
       </div>
     </header>

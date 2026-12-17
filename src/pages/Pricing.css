@@ -1,0 +1,214 @@
+.pr-factors {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  margin: 2.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.pr-factors li {
+  padding: 1.6rem 1.8rem 1.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.pr-factors span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--blue);
+}
+.pr-factors h3 {
+  margin: 0.4rem 0 0.35rem;
+  font-size: 1.02rem;
+}
+.pr-factors p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.pr-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+  margin-top: 2.6rem;
+  align-items: stretch;
+}
+.pr-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.8rem 1.8rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+}
+.pr-card--hl {
+  background: var(--navy-800);
+  border-color: var(--navy-800);
+  color: #fff;
+  box-shadow: 0 1.5rem 3rem -1.2rem rgba(6, 21, 34, 0.45);
+}
+.pr-card__flag {
+  position: absolute;
+  top: 0;
+  left: 1.8rem;
+  transform: translateY(-50%);
+  padding: 0.3rem 0.7rem;
+  border-radius: 3px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.pr-card h3 {
+  margin: 0;
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+}
+.pr-card__summary {
+  margin: 0.6rem 0 1.4rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--muted);
+  min-height: 4.3em;
+}
+.pr-card__price {
+  margin: 0 0 1.2rem;
+  padding: 1rem 0;
+  border-block: 1px solid var(--line);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.pr-card__price small {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.pr-card__ideal {
+  margin: 0 0 1.6rem;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.pr-card__ideal b {
+  color: var(--text);
+}
+.pr-card--hl .pr-card__summary,
+.pr-card--hl .pr-card__price small,
+.pr-card--hl .pr-card__ideal {
+  color: #b9c8d7;
+}
+.pr-card--hl .pr-card__ideal b {
+  color: #fff;
+}
+.pr-card--hl .pr-card__price {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+.pr-card--hl .arrow-link {
+  color: #fff;
+}
+.pr-card__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: auto;
+}
+.pr-card__actions .btn {
+  width: 100%;
+  justify-content: center;
+}
+.btn--dark-outline {
+  border: 1px solid var(--text);
+  color: var(--text);
+  background: transparent;
+}
+.btn--dark-outline:hover {
+  background: var(--text);
+  color: #fff;
+}
+.pr-table-wrap {
+  position: relative;
+  margin-top: 2.2rem;
+  overflow-x: auto;
+}
+.pr-table {
+  min-width: 40rem;
+}
+.pr-table th[scope='row'] {
+  font-weight: 500;
+}
+.pr-table td,
+.pr-table thead th:not(:first-child) {
+  width: 18%;
+  text-align: center;
+}
+.pr-table .is-hl {
+  background: rgba(7, 156, 235, 0.06);
+}
+.pr-group th {
+  padding-top: 1.6rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--blue-600);
+}
+.pr-yes {
+  width: 1.15rem;
+  height: 1.15rem;
+  color: var(--blue);
+}
+.pr-no {
+  width: 1rem;
+  height: 1rem;
+  color: #b3bfcb;
+}
+.pr-note {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.pr-notice {
+  margin-top: 2rem;
+}
+@media (max-width: 1023px) {
+  .pr-factors {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pr-cards {
+    grid-template-columns: 1fr;
+    max-width: 34rem;
+    margin-inline: auto;
+  }
+  .pr-card__summary {
+    min-height: 0;
+  }
+}
+@media (max-width: 559px) {
+  .pr-factors {
+    grid-template-columns: 1fr;
+  }
+}
+.pr-scroll-hint {
+  display: none;
+  margin: 1.4rem 0 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--blue-600);
+}
+@media (max-width: 699px) {
+  .pr-scroll-hint {
+    display: block;
+  }
+  .pr-table-wrap {
+    margin-top: 0.6rem;
+  }
+  .pr-table th[scope='row'] {
+    min-width: 11rem;
+  }
+}

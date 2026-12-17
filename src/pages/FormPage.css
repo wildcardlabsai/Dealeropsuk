@@ -1,0 +1,125 @@
+.fp-layout {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.fp-card {
+  padding: 2.2rem 2.2rem 2rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1.2rem 2.4rem -1.6rem rgba(6, 21, 34, 0.25);
+}
+.fp-card__title {
+  margin: 0;
+  font-size: 1.4rem;
+  letter-spacing: -0.02em;
+}
+.fp-card__intro {
+  margin: 0.4rem 0 1.6rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.fp-privacy {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.fp-aside {
+  display: grid;
+  gap: 1.2rem;
+}
+.fp-aside__block {
+  padding: 1.7rem 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+.fp-aside__block > svg {
+  width: 1.7rem;
+  height: 1.7rem;
+  color: var(--blue);
+  margin-bottom: 0.8rem;
+}
+.fp-aside__block h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.08rem;
+}
+.fp-aside__block p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.fp-aside__block .btn {
+  margin-top: 1.2rem;
+}
+.fp-aside__block--dark {
+  background: var(--navy-800);
+  border-color: var(--navy-800);
+  color: #fff;
+}
+.fp-aside__block--dark p {
+  color: #b9c8d7;
+}
+.fp-contact {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+.fp-contact li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.fp-contact svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  color: var(--blue);
+}
+.fp-steps {
+  display: grid;
+  gap: 1.1rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.fp-steps li {
+  display: flex;
+  gap: 0.9rem;
+}
+.fp-steps span {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background: var(--blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.fp-steps b {
+  font-size: 0.92rem;
+}
+.fp-steps p {
+  margin-top: 0.2rem;
+  font-size: 0.84rem;
+}
+@media (max-width: 1023px) {
+  .fp-layout {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 559px) {
+  .fp-card {
+    padding: 1.5rem 1.2rem;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

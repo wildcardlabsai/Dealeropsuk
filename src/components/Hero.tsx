@@ -1,14 +1,14 @@
 import LaptopMockup from './LaptopMockup'
 import DealerDashboard from './DealerDashboard'
 import { ArrowRight, CheckCircle } from './Icons'
-import { openDemo } from './demo'
+import { Link } from '../router/router'
 import './Hero.css'
 
 const benefits = ['Manage Stock', 'Sell More Cars', 'Save Time', 'Grow Your Business']
 
 export default function Hero() {
   return (
-    <section className="hero" id="top" aria-labelledby="hero-title">
+    <section className="hero" aria-labelledby="hero-title">
       <div className="hero__glow" aria-hidden="true" />
       <div className="hero__inner">
         <div className="hero__copy">
@@ -20,12 +20,12 @@ export default function Hero() {
             An integrated DMS, bespoke website and powerful integrations, built for independent car dealers.
           </p>
           <div className="hero__ctas">
-            <a href="#demo" className="btn btn--primary" onClick={openDemo}>
+            <Link to="/book-a-demo" className="btn btn--primary">
               Book a Demo <ArrowRight />
-            </a>
-            <a href="#platform" className="btn btn--outline">
+            </Link>
+            <Link to="/platform" className="btn btn--outline">
               See the Platform
-            </a>
+            </Link>
           </div>
           <ul className="hero__benefits">
             {benefits.map((b) => (

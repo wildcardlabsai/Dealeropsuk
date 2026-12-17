@@ -1,0 +1,404 @@
+/* Shared inner-page layouts. Page-specific blocks are prefixed by page. */
+
+/* ---------- Module grid ---------- */
+.modgrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  margin: 2.6rem 0 0;
+  padding: 0;
+  list-style: none;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.modgrid li {
+  display: flex;
+}
+.modgrid a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 1.7rem 1.6rem 1.5rem;
+  background: #fff;
+  color: var(--text);
+  transition: background-color 0.15s ease;
+}
+.modgrid a:hover {
+  background: var(--pale-2);
+}
+.modgrid svg.modgrid__icon {
+  width: 2.3rem;
+  height: 2.3rem;
+  color: var(--text);
+}
+.modgrid h3 {
+  margin: 1rem 0 0.45rem;
+  font-size: 1.1rem;
+}
+.modgrid p {
+  margin: 0 0 1.2rem;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.modgrid .arrow-link {
+  margin-top: auto;
+  font-size: 0.85rem;
+}
+.modgrid .pill {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.4rem;
+}
+.section--pale .modgrid a {
+  background: #fff;
+}
+
+/* ---------- Workflow rail (dark) ---------- */
+.rail {
+  display: grid;
+  grid-template-columns: repeat(var(--n, 6), 1fr);
+  margin: 2.8rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: rail;
+}
+.rail li {
+  position: relative;
+  padding: 2.2rem 1rem 0 0;
+  counter-increment: rail;
+}
+.rail li::before {
+  content: '';
+  position: absolute;
+  top: 0.55rem;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--blue), rgba(7, 156, 235, 0.25));
+}
+.rail li::after {
+  content: counter(rail, decimal-leading-zero);
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding-right: 0.5rem;
+  background: var(--navy-800);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--blue);
+  letter-spacing: 0.06em;
+}
+.rail b {
+  display: block;
+  font-size: 0.98rem;
+  color: #fff;
+}
+.rail span {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #9fb2c6;
+}
+.rail a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--blue);
+}
+.rail--light li::after {
+  background: #fff;
+}
+.rail--light b {
+  color: var(--text);
+}
+.rail--light span {
+  color: var(--muted);
+}
+.section--pale .rail--light li::after {
+  background: var(--pale);
+}
+
+/* ---------- Benefit / capability lists ---------- */
+.caps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 2.4rem;
+  margin: 2.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.caps--2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.caps--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+.caps li {
+  padding-top: 1rem;
+  border-top: 2px solid var(--text);
+}
+.caps li.is-blue {
+  border-top-color: var(--blue);
+}
+.caps h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+}
+.caps p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.caps svg {
+  display: block;
+  width: 1.7rem;
+  height: 1.7rem;
+  margin-bottom: 0.8rem;
+  color: var(--blue);
+}
+.section--dark .caps li,
+.section--navy-glow .caps li {
+  border-top-color: rgba(255, 255, 255, 0.2);
+}
+.section--dark .caps h3,
+.section--navy-glow .caps h3 {
+  color: #fff;
+}
+.section--dark .caps p,
+.section--navy-glow .caps p {
+  color: #9fb2c6;
+}
+
+/* ---------- Photo block ---------- */
+.photo {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--navy-800);
+}
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photo--tall {
+  aspect-ratio: 4 / 4.4;
+}
+.photo--wide {
+  aspect-ratio: 16 / 9;
+}
+
+/* ---------- Audience columns ---------- */
+.aud {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.6rem;
+}
+.aud article {
+  padding: 1.8rem 1.6rem;
+  border-radius: 6px;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+.aud svg {
+  width: 2rem;
+  height: 2rem;
+  color: var(--blue);
+}
+.aud h3 {
+  margin: 0.9rem 0 0.5rem;
+  font-size: 1.08rem;
+}
+.aud p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* ---------- Feature rows (features overview) ---------- */
+.frow {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+.frow + .frow {
+  margin-top: 5rem;
+}
+.frow--flip > :first-child {
+  order: 2;
+}
+.frow > div > p.frow__num {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--blue);
+}
+.frow__num svg {
+  width: 1.6rem;
+  height: 1.6rem;
+  color: var(--text);
+}
+.frow h2 {
+  margin: 0.8rem 0 0.7rem;
+  font-size: 1.85rem;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+.frow > div > p {
+  margin: 0 0 1.2rem;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.frow .ticks {
+  margin-bottom: 1.5rem;
+}
+
+/* ---------- Page-local nav (other modules) ---------- */
+.pnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+.pnav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.pnav a svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  color: var(--blue);
+}
+.pnav a:hover {
+  border-color: var(--blue);
+}
+
+/* ---------- Generic table ---------- */
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.tbl th,
+.tbl td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.tbl thead th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+@media (max-width: 1023px) {
+  .modgrid,
+  .caps,
+  .caps--4,
+  .aud {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .rail {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 2rem;
+  }
+  .frow {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .frow--flip > :first-child {
+    order: 0;
+  }
+  .frow + .frow {
+    margin-top: 4rem;
+  }
+}
+@media (max-width: 639px) {
+  .modgrid,
+  .caps,
+  .caps--2,
+  .caps--4,
+  .aud {
+    grid-template-columns: 1fr;
+  }
+  .rail {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+  }
+  .rail li {
+    padding: 0 0 1.6rem 2.6rem;
+  }
+  .rail li::before {
+    top: 0.3rem;
+    bottom: 0;
+    left: 0.75rem;
+    right: auto;
+    width: 2px;
+    height: auto;
+  }
+  .rail li::after {
+    padding: 0.2rem 0;
+  }
+  .frow h2 {
+    font-size: 1.55rem;
+  }
+}
+
+.pnav--dark {
+  margin-top: 0.4rem;
+}
+.pnav--dark a {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+.pnav--dark a:hover {
+  background: rgba(7, 156, 235, 0.15);
+  border-color: var(--blue);
+}
+.frow {
+  scroll-margin-top: 5rem;
+}
+.frow__num .pill {
+  margin-left: 0.4rem;
+}
+.notebox strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+.notebox p {
+  margin: 0;
+}
+.faq-web-link {
+  margin-top: 1.4rem;
+}
+.modgrid .arrow-link {
+  align-self: flex-start;
+}
+.prose .ticks {
+  margin-top: 1.4rem;
+}

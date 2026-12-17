@@ -10,7 +10,7 @@
   max-width: calc(1024 * var(--u));
   min-height: calc(93 * var(--u));
   margin: 0 auto;
-  padding: 0 calc(51 * var(--u)) 0 var(--gutter);
+  padding: calc(16 * var(--u)) calc(51 * var(--u)) calc(16 * var(--u)) var(--gutter);
 }
 .cta h2 {
   font-size: calc(24 * var(--u));
@@ -59,6 +59,46 @@
 }
 @media (max-width: 559px) {
   .cta .cta__btn {
+    width: 100%;
+  }
+}
+
+.cta__actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: calc(14 * var(--u));
+}
+.cta__inner > div:first-child {
+  min-width: 0;
+}
+.cta .cta__ghost,
+.cta .cta__btn {
+  white-space: nowrap;
+}
+.cta .cta__ghost {
+  height: calc(38 * var(--u));
+  padding: 0 calc(18 * var(--u));
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  color: #fff;
+  font-size: calc(13.5 * var(--u));
+  font-weight: 600;
+}
+.cta .cta__ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+@media (max-width: 1023px) {
+  .cta .cta__ghost {
+    height: 50px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 559px) {
+  .cta__actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .cta .cta__ghost {
     width: 100%;
   }
 }

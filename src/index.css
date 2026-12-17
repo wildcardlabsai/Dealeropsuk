@@ -299,3 +299,346 @@ ul {
     font-size: clamp(26px, 5.4vw, 34px);
   }
 }
+
+/* ==========================================================================
+   Shared page building blocks (inner pages + new homepage sections)
+   On desktop, 1rem tracks the reference scale (16 reference px) so rem-based
+   sections grow in step with the original homepage.
+   ========================================================================== */
+@media (min-width: 1024px) {
+  html {
+    font-size: calc(16 * var(--u));
+  }
+}
+
+.section {
+  padding: 5rem 0;
+  background: #fff;
+}
+.section--tight {
+  padding: 3.75rem 0;
+}
+.section--pale {
+  background: var(--pale);
+}
+.section--pale-2 {
+  background: var(--pale-2);
+}
+.section--dark {
+  background: var(--navy-800);
+  color: #fff;
+}
+.section--navy-glow {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(50% 60% at 85% 100%, rgba(7, 156, 235, 0.22), rgba(7, 156, 235, 0) 70%),
+    radial-gradient(40% 50% at 0% 0%, rgba(13, 50, 85, 0.6), rgba(13, 50, 85, 0) 70%),
+    var(--navy-800);
+  color: #fff;
+}
+.section + .section:not([class*='--']) {
+  border-top: 1px solid #eef1f5;
+}
+
+/* Breadcrumbs */
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.72rem;
+  color: #9fb1c3;
+}
+.crumbs li + li::before {
+  content: '/';
+  margin-right: 0.35rem;
+  color: #4f6378;
+}
+.crumbs a:hover {
+  color: #fff;
+}
+.crumbs [aria-current] {
+  color: #dbe6f0;
+}
+
+/* Section heading */
+.shead {
+  max-width: 40rem;
+}
+.shead--center {
+  margin: 0 auto;
+  text-align: center;
+}
+.shead--center .eyebrow {
+  justify-content: center;
+}
+.shead__title {
+  margin-top: 0.75rem;
+  font-size: 2.15rem;
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  color: var(--charcoal);
+}
+.shead__lead {
+  margin-top: 1rem;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: #3a4756;
+}
+.shead--light .shead__title {
+  color: #fff;
+}
+.shead--light .shead__lead {
+  color: #c6d3e0;
+}
+
+/* Status / tag pills */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 1.5rem;
+  padding: 0 0.6rem;
+  border-radius: 99px;
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.pill::before {
+  content: '';
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+.pill--available {
+  background: #e3f8ec;
+  color: #0b7a3b;
+}
+.pill--in-development {
+  background: #e4f3fd;
+  color: #0471ad;
+}
+.pill--planned {
+  background: #efeafd;
+  color: #5b3fc4;
+}
+.pill--enquire {
+  background: #fdf1e2;
+  color: #a15c07;
+}
+.pill--neutral {
+  background: #edf1f5;
+  color: #44515f;
+}
+.pill--neutral::before {
+  display: none;
+}
+
+/* Illustrative caption beneath product screens */
+.illus-note {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+  font-size: 0.7rem;
+  color: #6b7886;
+}
+.illus-note::before {
+  content: '';
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  border: 1.5px solid currentColor;
+}
+.section--dark .illus-note,
+.section--navy-glow .illus-note,
+.phero .illus-note {
+  color: #8ea2b6;
+}
+
+/* FAQ accordion */
+.faq {
+  border-top: 1px solid var(--line);
+}
+.faq__item {
+  border-bottom: 1px solid var(--line);
+}
+.faq__item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.15rem 0.25rem;
+  cursor: pointer;
+  list-style: none;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--charcoal);
+}
+.faq__item summary::-webkit-details-marker {
+  display: none;
+}
+.faq__item summary:hover {
+  color: var(--blue-600);
+}
+.faq__icon {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  color: var(--blue);
+  transition: transform 0.2s ease;
+}
+.faq__item[open] .faq__icon {
+  transform: rotate(45deg);
+}
+.faq__answer {
+  padding: 0 2.5rem 1.3rem 0.25rem;
+}
+.faq__answer p {
+  font-size: 0.93rem;
+  line-height: 1.7;
+  color: #3a4756;
+}
+
+/* Two-column editorial helper */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+.split--wide-right {
+  grid-template-columns: 0.85fr 1.15fr;
+}
+.prose p {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: #344250;
+}
+.prose p + p {
+  margin-top: 1rem;
+}
+.section--dark .prose p,
+.section--navy-glow .prose p {
+  color: #c6d3e0;
+}
+
+/* Tick list */
+.ticks {
+  display: grid;
+  gap: 0.7rem;
+}
+.ticks li {
+  display: flex;
+  gap: 0.7rem;
+  font-size: 0.93rem;
+  line-height: 1.5;
+  color: #2c3846;
+}
+.ticks svg {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.1rem;
+  padding: 0.18rem;
+  border-radius: 50%;
+  background: var(--blue-light);
+  color: var(--blue-600);
+}
+.section--dark .ticks li,
+.section--navy-glow .ticks li {
+  color: #dbe6f0;
+}
+.section--dark .ticks svg,
+.section--navy-glow .ticks svg {
+  background: rgba(7, 156, 235, 0.18);
+  color: #5cc4fb;
+}
+
+/* Text link on dark */
+.arrow-link--light {
+  color: #fff;
+}
+.arrow-link--light:hover {
+  color: #6fcbfb;
+}
+
+/* Note box */
+.notebox {
+  display: flex;
+  gap: 0.85rem;
+  padding: 1.1rem 1.25rem;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--blue);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: #344250;
+}
+.notebox svg {
+  flex: none;
+  width: 1.2rem;
+  height: 1.2rem;
+  color: var(--blue);
+  margin-top: 0.1rem;
+}
+.notebox strong {
+  color: var(--charcoal);
+}
+
+@media (max-width: 1023px) {
+  .section {
+    padding: 4rem 0;
+  }
+  .section--tight {
+    padding: 3rem 0;
+  }
+  .wrap {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .split,
+  .split--wide-right {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .shead__title {
+    font-size: clamp(1.75rem, 5.4vw, 2.4rem);
+  }
+}
+@media (max-width: 559px) {
+  .section {
+    padding: 3.25rem 0;
+  }
+  .faq__answer {
+    padding-right: 0.25rem;
+  }
+}
+
+.split--top {
+  align-items: start;
+}
+.faq-side {
+  display: flex;
+  gap: 1.6rem;
+  flex-wrap: wrap;
+  margin-top: 1.6rem;
+}
+
+main:focus {
+  outline: none;
+}
+@media (min-width: 1024px) {
+  .faq-wrap > :first-child {
+    position: sticky;
+    top: 6rem;
+  }
+}

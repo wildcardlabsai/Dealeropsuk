@@ -1,0 +1,133 @@
+.art-hero {
+  color: #fff;
+  background:
+    radial-gradient(60% 80% at 100% 100%, rgba(7, 156, 235, 0.28), rgba(7, 156, 235, 0) 70%),
+    linear-gradient(180deg, #061522 0%, #071827 100%);
+}
+.art-hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding-top: 2.6rem;
+  padding-bottom: 3.4rem;
+}
+.art-hero .res-meta {
+  margin-top: 1.2rem;
+  color: #9fb2c6;
+}
+.art-hero .res-meta span {
+  color: var(--blue);
+}
+.art-hero h1 {
+  margin: 0.8rem 0 1rem;
+  font-size: 2.45rem;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.art-hero__intro {
+  margin: 0;
+  font-size: 1.04rem;
+  line-height: 1.65;
+  color: #d4dfea;
+}
+.art-hero figure {
+  aspect-ratio: 4 / 3;
+}
+.art-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.art-layout {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 42rem);
+  gap: 4rem;
+  justify-content: center;
+}
+.art-toc {
+  position: sticky;
+  top: 6rem;
+  align-self: start;
+}
+.art-toc ol {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-left: 1px solid var(--line);
+}
+.art-toc a {
+  display: block;
+  padding: 0.45rem 0 0.45rem 1rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.art-toc a:hover {
+  color: var(--blue-600);
+}
+.art-body section {
+  scroll-margin-top: 6rem;
+}
+.art-body section + section {
+  margin-top: 2.4rem;
+}
+.art-body h2 {
+  margin: 0 0 0.9rem;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.art-body p,
+.art-body li {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: #2e3b49;
+}
+.art-body p {
+  margin: 0 0 1rem;
+}
+.art-body ul {
+  margin: 0 0 1rem;
+  padding-left: 1.2rem;
+}
+.art-body li::marker {
+  color: var(--blue);
+}
+.art-disclaimer {
+  margin-top: 2.6rem !important;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.85rem !important;
+  color: var(--muted) !important;
+}
+.art-related__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.art-related__head h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.art-related {
+  margin-top: 1.6rem;
+  padding-top: 0;
+  border-top: 0;
+}
+@media (max-width: 1023px) {
+  .art-hero__inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .art-hero h1 {
+    font-size: clamp(1.9rem, 6vw, 2.4rem);
+  }
+  .art-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .art-toc {
+    position: static;
+  }
+}

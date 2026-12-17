@@ -71,25 +71,31 @@ function Chart() {
   )
 }
 
+export function DashSidebar({ active = 'Dashboard' }: { active?: string }) {
+  return (
+    <aside className="dd-side" aria-hidden="true">
+      <div className="dd-side__logo">
+        <LogoMark size={12} className="dd-side__mark" />
+        <span>DealerOps</span>
+      </div>
+      <ul>
+        {sideNav.map((n) => (
+          <li key={n.label} className={n.label === active ? 'is-active' : ''}>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              {ico[n.icon]}
+            </svg>
+            {n.label}
+          </li>
+        ))}
+      </ul>
+    </aside>
+  )
+}
+
 export default function DealerDashboard() {
   return (
-    <div className="dd" role="img" aria-label="DealerOps dashboard showing 48 vehicles in stock, 12 new enquiries, 6 sales this month and £29,450 gross profit, a sales performance chart and a recent stock list">
-      <aside className="dd-side" aria-hidden="true">
-        <div className="dd-side__logo">
-          <LogoMark size={12} className="dd-side__mark" />
-          <span>DealerOps</span>
-        </div>
-        <ul>
-          {sideNav.map((n, i) => (
-            <li key={n.label} className={i === 0 ? 'is-active' : ''}>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                {ico[n.icon]}
-              </svg>
-              {n.label}
-            </li>
-          ))}
-        </ul>
-      </aside>
+    <div className="dd" role="img" aria-label="Illustrative DealerOps dashboard showing vehicles in stock, new enquiries, sales this month, gross profit, a sales performance chart and a recent stock list">
+      <DashSidebar />
 
       <div className="dd-main" aria-hidden="true">
         <div className="dd-top">

@@ -1,0 +1,62 @@
+.fp-caphead {
+  display: flex;
+  align-items: flex-end;
+  gap: 1.2rem;
+}
+.fp-caphead__icon {
+  flex: none;
+  width: 3.2rem;
+  height: 3.2rem;
+  padding: 0.7rem;
+  border-radius: 6px;
+  background: var(--blue-light);
+  color: var(--blue-600);
+}
+.fp-caphead .pill {
+  margin-left: auto;
+  margin-bottom: 0.4rem;
+}
+.fx-warranty {
+  display: grid;
+  grid-template-columns: 0.85fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  margin: 2.6rem 0 2.2rem;
+}
+.fx-status {
+  background: #fff;
+  border: 1px solid var(--line);
+}
+.fx-more {
+  margin-top: 1.2rem;
+}
+.fx-report {
+  max-width: 58rem;
+  margin: 2.6rem auto 0;
+}
+.fp-more__title {
+  font-size: 1.15rem;
+}
+.section--dark .rail {
+  margin-top: 3.5rem;
+}
+@media (max-width: 1023px) {
+  .fx-warranty {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 559px) {
+  .fp-caphead {
+    flex-wrap: wrap;
+  }
+  .fp-caphead .pill {
+    margin-left: 0;
+  }
+}
+.fx-h3 {
+  margin: 0 0 1.2rem;
+  font-size: 1.2rem;
+}
+.fx-places {
+  margin-bottom: 2.4rem;
+}

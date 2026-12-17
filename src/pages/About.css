@@ -1,0 +1,46 @@
+.ab-photo {
+  aspect-ratio: 4 / 4.2;
+}
+.ab-prose {
+  margin: 1.4rem 0 1.6rem;
+}
+.ab-principles {
+  grid-template-columns: repeat(4, 1fr);
+}
+.ab-vision {
+  text-align: center;
+}
+.ab-vision .wrap {
+  max-width: 54rem;
+}
+.ab-vision .eyebrow {
+  justify-content: center;
+}
+.ab-vision h2 {
+  margin: 1rem 0 1.2rem;
+  font-size: 2.1rem;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+.ab-vision h2 em {
+  font-style: normal;
+  color: var(--blue);
+}
+.ab-vision p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+@media (max-width: 1023px) {
+  .ab-principles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 639px) {
+  .ab-principles {
+    grid-template-columns: 1fr;
+  }
+  .ab-vision h2 {
+    font-size: 1.6rem;
+  }
+}

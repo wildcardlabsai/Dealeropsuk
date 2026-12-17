@@ -1,0 +1,67 @@
+.ws-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.ws-compare__col {
+  padding: 1.6rem 1.5rem;
+  background: var(--pale-2);
+}
+.ws-compare__col--us {
+  background: var(--navy-800);
+  color: #fff;
+}
+.ws-compare h3 {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+}
+.ws-compare ul {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ws-compare li {
+  display: flex;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.ws-compare--us li,
+.ws-compare__col--us li {
+  color: #d4dfea;
+}
+.ws-compare svg {
+  flex: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin-top: 0.1rem;
+  color: #8a98a8;
+}
+.ws-compare__col--us svg {
+  color: var(--blue);
+}
+.ws-gal {
+  margin-top: 2.6rem;
+}
+.ws-seo {
+  max-width: 52rem;
+  margin: 2.6rem 0 0;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.ws-dms__caps {
+  margin-top: 2rem;
+}
+@media (max-width: 559px) {
+  .ws-compare {
+    grid-template-columns: 1fr;
+  }
+}

@@ -50,44 +50,40 @@
 .testi__mark {
   position: absolute;
   left: calc(26 * var(--u));
-  top: calc(-12 * var(--u));
-  width: calc(24 * var(--u));
+  top: calc(2 * var(--u));
+  width: calc(26 * var(--u));
   height: auto;
-  color: var(--blue);
 }
-.testi blockquote {
-  margin: calc(-14 * var(--u)) 0 0;
+.testi__statement {
+  font-size: calc(22 * var(--u));
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #fff;
 }
-.testi blockquote p {
-  font-size: calc(14.4 * var(--u));
-  line-height: 1.26;
-  font-weight: 400;
-  letter-spacing: -0.005em;
-  color: #f4f7fa;
-}
-.testi__author {
-  display: flex;
-  align-items: center;
-  gap: calc(16 * var(--u));
-  margin-top: calc(10 * var(--u));
-}
-.testi__author img {
-  width: calc(46 * var(--u));
-  height: calc(46 * var(--u));
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid rgba(255, 255, 255, 0.2);
-}
-.testi__author b {
-  display: block;
+.testi__text {
+  margin-top: calc(8 * var(--u));
+  max-width: calc(380 * var(--u));
   font-size: calc(12.6 * var(--u));
-  font-weight: 650;
+  line-height: 1.45;
+  color: #c6d3e0;
 }
-.testi__author span span {
-  display: block;
-  margin-top: calc(3 * var(--u));
-  font-size: calc(11.5 * var(--u));
-  color: #d5dde6;
+.testi__link {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(6 * var(--u));
+  margin-top: calc(10 * var(--u));
+  font-size: calc(12 * var(--u));
+  font-weight: 600;
+  color: #6fcbfb;
+}
+.testi__link svg {
+  width: calc(13 * var(--u));
+  height: calc(13 * var(--u));
+  transition: transform 0.18s ease;
+}
+.testi__link:hover svg {
+  transform: translateX(3px);
 }
 
 @media (max-width: 1023px) {
@@ -112,28 +108,23 @@
   }
   .testi__mark {
     position: static;
-    width: 32px;
-    margin-bottom: 18px;
+    width: 34px;
+    margin-bottom: 16px;
   }
-  .testi blockquote {
-    margin: 0;
+  .testi__statement {
+    font-size: 26px;
   }
-  .testi blockquote p {
-    font-size: 18px;
-    line-height: 1.5;
-  }
-  .testi__author {
-    margin-top: 22px;
-  }
-  .testi__author img {
-    width: 52px;
-    height: 52px;
-  }
-  .testi__author b {
+  .testi__text {
     font-size: 16px;
+    line-height: 1.55;
   }
-  .testi__author span span {
-    font-size: 14px;
+  .testi__link {
+    margin-top: 16px;
+    font-size: 15px;
+  }
+  .testi__link svg {
+    width: 16px;
+    height: 16px;
   }
 }
 @media (min-width: 640px) and (max-width: 1023px) {

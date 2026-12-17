@@ -135,3 +135,18 @@
     padding: 28px 0 0;
   }
 }
+.integ__more {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(4 * var(--u));
+  font-weight: 600;
+  color: var(--blue-600);
+  white-space: nowrap;
+}
+.integ__more svg {
+  width: calc(11 * var(--u));
+  height: calc(11 * var(--u));
+}
+.integ__more:hover {
+  text-decoration: underline;
+}

@@ -1,14 +1,15 @@
-import { integrations } from '../config/site'
+import { featuredIntegrations } from '../content/integrations'
+import { Link } from '../router/router'
+import { ArrowRight } from './Icons'
 import './Integrations.css'
 
 /**
- * Text-based wordmark placeholders (not official partner artwork).
- * Swap in approved logo files once partner agreements and brand-usage
- * permissions are confirmed — see `integrations` in src/config/site.ts.
+ * Text-based wordmarks (not official partner artwork). Showing a name here does
+ * not imply a live integration or partnership — see /integrations for status.
  */
 function Wordmark({ name }: { name: string }) {
   switch (name) {
-    case 'AutoTrader':
+    case 'Auto Trader':
       return (
         <span className="wm wm--autotrader">
           <i aria-hidden="true" />
@@ -41,18 +42,23 @@ function Wordmark({ name }: { name: string }) {
 
 export default function Integrations() {
   return (
-    <section className="integ" id="integrations" aria-labelledby="integ-title">
+    <section className="integ" aria-labelledby="integ-title">
       <div className="integ__inner">
         <div className="integ__copy">
           <h2 id="integ-title" className="integ__label">
-            Works with the tools you already use
+            Designed to work with the tools you use
           </h2>
-          <p>Seamless integrations with leading automotive platforms and essential business tools.</p>
+          <p>
+            Built to connect with leading automotive platforms and business tools.{' '}
+            <Link to="/integrations" className="integ__more">
+              See integration status <ArrowRight />
+            </Link>
+          </p>
         </div>
-        <ul className="integ__logos" aria-label="Integration partners">
-          {integrations.map((i) => (
-            <li key={i.name} title={i.name}>
-              <Wordmark name={i.name} />
+        <ul className="integ__logos" aria-label="Automotive platforms DealerOps is designed to connect with">
+          {featuredIntegrations.map((n) => (
+            <li key={n} title={n}>
+              <Wordmark name={n} />
             </li>
           ))}
         </ul>

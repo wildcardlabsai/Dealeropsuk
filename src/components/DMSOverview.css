@@ -132,3 +132,9 @@
     grid-template-columns: 1fr;
   }
 }
+.dms__grid > li {
+  display: contents;
+}
+a.dms__panel {
+  color: inherit;
+}

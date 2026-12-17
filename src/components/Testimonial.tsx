@@ -1,33 +1,33 @@
-import { testimonial } from '../config/site'
-import { Quote } from './Icons'
+import { LogoMark } from './Logo'
+import { ArrowRight } from './Icons'
+import { Link } from '../router/router'
 import './Testimonial.css'
 
-// NOTE: placeholder testimonial — see `testimonial` in src/config/site.ts.
+/**
+ * Dark automotive statement band (formerly the mockup's testimonial).
+ * A fictional customer quote was removed: add a genuine, authorised
+ * testimonial here once one is available.
+ */
 export default function Testimonial() {
   return (
-    <section
-      className="testi"
-      id="testimonial"
-      aria-label="Customer testimonial"
-      data-placeholder={testimonial.isPlaceholder ? 'true' : undefined}
-    >
+    <section className="testi" aria-labelledby="statement-title">
       <div className="testi__photo" aria-hidden="true">
         <img src="/images/rear-light.webp" alt="" loading="lazy" decoding="async" />
       </div>
       <div className="testi__inner">
-        <figure className="testi__body">
-          <Quote className="testi__mark" />
-          <blockquote>
-            <p>“{testimonial.quote}”</p>
-          </blockquote>
-          <figcaption className="testi__author">
-            <img src={testimonial.photo} alt="" width="46" height="46" loading="lazy" decoding="async" />
-            <span>
-              <b>{testimonial.name}</b>
-              <span>{testimonial.business}</span>
-            </span>
-          </figcaption>
-        </figure>
+        <div className="testi__body">
+          <LogoMark className="testi__mark" />
+          <h2 id="statement-title" className="testi__statement">
+            One platform. Every part of your dealership.
+          </h2>
+          <p className="testi__text">
+            Add a vehicle once and follow it through the business — from preparation and advertising to enquiries, sale
+            and warranty.
+          </p>
+          <Link to="/platform" className="testi__link">
+            How the platform connects <ArrowRight />
+          </Link>
+        </div>
       </div>
     </section>
   )
