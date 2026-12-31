@@ -4,8 +4,8 @@
  * rather than live, set `availability` so the page labels it honestly.
  */
 
-export type ScreenKey = 'dashboard' | 'stock' | 'stocksync' | 'crm' | 'sales' | 'finance' | 'warranty' | 'reports'
-export type IconKey = 'car' | 'broadcast' | 'users' | 'pound' | 'shield' | 'chart'
+export type ScreenKey = 'dashboard' | 'stock' | 'stocksync' | 'crm' | 'sales' | 'finance' | 'warranty' | 'reports' | 'cra'
+export type IconKey = 'car' | 'broadcast' | 'users' | 'pound' | 'shield' | 'chart' | 'scale'
 
 export type Feature = {
   slug: string
@@ -182,6 +182,38 @@ export const features: Feature[] = [
       ],
     },
     workflow: ['Package configured', 'Vehicle sold', 'Certificate issued', 'Cover tracked', 'Claims recorded'],
+  },
+  {
+    slug: 'cra-shield',
+    name: 'CRA Shield',
+    icon: 'scale',
+    short: 'Understand where you and your customer stand under the Consumer Rights Act.',
+    title: 'Know where you stand when a customer reports a fault.',
+    lead: 'CRA Shield is a Consumer Rights Act helper for dealers. Enter a few details about the sale and the problem, and it sets out the likely position of both your dealership and your customer at that point in time.',
+    metaTitle: 'CRA Shield – Consumer Rights Act Helper for Car Dealers',
+    metaDescription:
+      'CRA Shield helps independent car dealers understand their position and their customer’s rights under the Consumer Rights Act 2015 when a fault is reported. General guidance, not legal advice.',
+    screen: 'cra',
+    availability: 'In development',
+    capabilities: [
+      { title: 'Guided case checks', text: 'Answer simple questions about the sale, the customer and the fault.' },
+      { title: 'Where the customer stands', text: 'A plain-English summary of the remedies the customer is likely to be entitled to.' },
+      { title: 'Where you stand', text: 'Your likely position and options as the dealer at that stage.' },
+      { title: 'Timeline awareness', text: 'Recognises the key stages: 30 days, six months and beyond.' },
+      { title: 'Linked to the sale', text: 'Designed to use the sale date, vehicle and customer already held in DealerSuite.' },
+      { title: 'Repair attempts tracked', text: 'Record repairs and replacements so the next stage is clear.' },
+      { title: 'Case notes and records', text: 'Keep a dated record of reports, inspections, decisions and communication.' },
+      { title: 'Suggested next steps', text: 'Practical prompts on what to check, record or ask for next.' },
+      { title: 'Signposting', text: 'Clear prompts to take professional advice when a case needs it.' },
+    ],
+    story: {
+      heading: 'Fault reports are stressful for both sides',
+      paragraphs: [
+        'When a customer comes back with a problem, the first question is usually “what do we have to do?” The answer depends on when the vehicle was bought, what has happened since and how it was sold — and getting it wrong can cost money or a good reputation.',
+        'CRA Shield is designed to give dealers a clear, balanced starting point: the customer’s likely rights, your likely position and the sensible next steps. It provides general guidance, not legal advice, and it will point you towards professional advice when a case needs it.',
+      ],
+    },
+    workflow: ['Fault reported', 'Details entered', 'Positions explained', 'Remedy agreed', 'Case recorded'],
   },
   {
     slug: 'reporting',

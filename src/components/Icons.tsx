@@ -52,6 +52,11 @@ export const Layers = (p: P) => (
     <path d="M3 16.5L12 21l9-4.5" />
   </svg>
 )
+export const Scale = (p: P) => (
+  <svg {...base(p)}>
+    <path d="M12 3v18M7 21h10M4 7h16M7.5 7l-3.5 7a3.5 3.5 0 0 0 7 0zM16.5 7l-3.5 7a3.5 3.5 0 0 0 7 0z" />
+  </svg>
+)
 export const Shield = (p: P) => (
   <svg {...base(p)}>
     <path d="M12 2.8l7.5 3v5.6c0 4.6-3.1 8.3-7.5 9.8-4.4-1.5-7.5-5.2-7.5-9.8V5.8z" />

@@ -67,6 +67,7 @@ export const comparison: { group: string; rows: { label: string; values: [Cell, 
     rows: [
       { label: 'Finance calculators', values: ['Optional', true, true] },
       { label: 'Warranty Manager', values: ['Optional', 'Optional', true] },
+      { label: 'CRA Shield (in development)', values: ['Optional', 'Optional', true] },
     ],
   },
   {

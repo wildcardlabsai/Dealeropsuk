@@ -15,7 +15,7 @@ const journey = [
   { title: 'Advertise', text: 'Publish to your website and supported channels.', to: '/features/stocksync' },
   { title: 'Engage', text: 'Enquiries arrive linked to the vehicle.', to: '/features/crm-sales' },
   { title: 'Sell', text: 'Manage test drives, deals, finance and paperwork.', to: '/features/crm-sales' },
-  { title: 'Protect', text: 'Issue warranty documentation from the sale.', to: '/features/warranty-manager' },
+  { title: 'Protect', text: 'Issue warranties and handle after-sale faults.', to: '/features/warranty-manager' },
   { title: 'Review', text: 'See profit, stock age and performance.', to: '/features/reporting' },
 ]
 
@@ -128,7 +128,7 @@ export default function Platform() {
           <SectionHead
             id="pl-modules"
             eyebrow="Platform modules"
-            title="Six modules. One platform."
+            title="Seven modules. One platform."
             lead="Each module handles one part of the dealership and shares its information with the others."
           />
           <ul className="modgrid">

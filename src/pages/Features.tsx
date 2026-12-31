@@ -20,7 +20,7 @@ export default function Features() {
             The tools to run <em>your dealership.</em>
           </>
         }
-        lead="Six connected modules covering the working life of every vehicle — from the day it arrives to the day it is sold and beyond. Use them together as one platform, configured around the way your dealership works."
+        lead="Seven connected modules covering the working life of every vehicle — from the day it arrives to the day it is sold and beyond. Use them together as one platform, configured around the way your dealership works."
         actions={
           <div className="pnav pnav--dark">
             {features.map((f) => {

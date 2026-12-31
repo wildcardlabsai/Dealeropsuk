@@ -1,5 +1,5 @@
 import type { IconKey } from '../content/features'
-import { BarChart, Broadcast, Car, Pound, Shield, Users } from './Icons'
+import { BarChart, Broadcast, Car, Pound, Scale, Shield, Users } from './Icons'
 
 export const featureIcons: Record<IconKey, typeof Car> = {
   car: Car,
@@ -8,4 +8,5 @@ export const featureIcons: Record<IconKey, typeof Car> = {
   pound: Pound,
   shield: Shield,
   chart: BarChart,
+  scale: Scale,
 }

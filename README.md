@@ -33,7 +33,7 @@ the prerendered markup and handles navigation without reloading.
 | `/` | Home |
 | `/platform` | Platform overview |
 | `/features` | Features overview |
-| `/features/stock-management`, `/stocksync`, `/crm-sales`, `/finance`, `/warranty-manager`, `/reporting` | Feature pages (one template, content in `src/content/features.ts`) |
+| `/features/stock-management`, `/stocksync`, `/crm-sales`, `/finance`, `/warranty-manager`, `/cra-shield`, `/reporting` | Feature pages (one template, content in `src/content/features.ts`) |
 | `/websites` | Bespoke websites |
 | `/websites/examples/premium`, `/traditional`, `/performance` | Full previews of the three fictional example websites (content in `src/content/siteExamples.ts`) |
 | `/integrations` | Integration directory |
@@ -86,6 +86,9 @@ All of these live in `src/config/site.ts` or `src/content/`.
   and the StockSync page. Only use `available` for a connection that works today.
 - **Module availability** (`content/features.ts → availability`): blank means no label. Set e.g.
   `'In development'` for anything not live yet.
+- **CRA Shield** (`content/craShield.ts`): the Consumer Rights Act guidance used by the example checker on
+  `/features/cra-shield` is general information written for the website. Have it reviewed by a qualified adviser
+  before launch, then set `craLastReviewed`. The module is labelled "In development" in `content/features.ts`.
 - **Pricing** (`content/pricing.ts`): packages and the comparison are illustrative; no prices are shown.
 - **Legal pages**: there are no privacy policy or terms pages yet. Add them before collecting form submissions.
 

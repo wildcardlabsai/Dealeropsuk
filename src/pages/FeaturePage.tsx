@@ -4,6 +4,7 @@ import SectionHead from '../components/ui/SectionHead'
 import CtaBanner from '../components/ui/CtaBanner'
 import { AppScreen, FinanceScreen, ScreenFrame } from '../components/mockups/Screens'
 import WarrantyCertificate from '../components/mockups/WarrantyCertificate'
+import CraChecker from '../components/cra/CraChecker'
 import { Link } from '../router/router'
 import { features, type Feature } from '../content/features'
 import { integrationByName, integrations, statusLabels } from '../content/integrations'
@@ -150,6 +151,35 @@ function Extra({ f }: { f: Feature }) {
       </section>
     )
   }
+  if (f.slug === 'cra-shield')
+    return (
+      <section className="section section--pale" id="try" aria-labelledby="cra-try">
+        <div className="wrap">
+          <SectionHead
+            id="cra-try"
+            eyebrow="Try an example"
+            title="Where do you stand?"
+            lead="Change the details below to see how the likely position of the dealer and the customer changes over time. This is a simplified illustration of how CRA Shield is designed to work; nothing you enter is stored or sent."
+          />
+          <CraChecker />
+          <div className="cra-notices">
+            <Notice title="General guidance, not legal advice">
+              <p>
+                CRA Shield summarises the Consumer Rights Act 2015 as it applies to used vehicles sold by a trader to a consumer in the UK. It does not
+                give legal advice, and it does not decide who is right in a dispute. For complex or disputed cases, take advice from a qualified
+                professional.
+              </p>
+            </Notice>
+            <Notice title="Fair to both sides">
+              <p>
+                CRA Shield is designed to show the customer’s rights as clearly as the dealer’s position. It is intended to help dealers handle fault
+                reports properly, not to help avoid obligations to customers.
+              </p>
+            </Notice>
+          </div>
+        </div>
+      </section>
+    )
   if (f.slug === 'reporting')
     return (
       <section className="section section--pale section--tight" aria-label="About the figures shown">

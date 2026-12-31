@@ -60,3 +60,22 @@
 .fx-places {
   margin-bottom: 2.4rem;
 }
+
+.cra-notices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.cra-notices .notebox {
+  margin: 0;
+}
+@media (max-width: 1023px) {
+  .cra-notices {
+    grid-template-columns: 1fr;
+  }
+}
+
+#try {
+  scroll-margin-top: 3rem;
+}

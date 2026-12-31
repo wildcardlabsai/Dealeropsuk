@@ -16,6 +16,7 @@ const ico = {
   finance: <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15 8.5a3 3 0 0 0-5.5 1.6V12c0 1.8-.5 3-1.5 4h7.5M8 12.5h5" />,
   warranties: <path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z" />,
   reports: <path d="M5 21V10M12 21V4M19 21v-7" />,
+  cra: <path d="M12 3v18M8 21h8M4 7h16M7.5 7l-3 6.5a3 3 0 0 0 6 0zM16.5 7l-3 6.5a3 3 0 0 0 6 0z" />,
   settings: <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 13a7.5 7.5 0 0 0 0-2l2-1.6-2-3.4-2.4 1a7.6 7.6 0 0 0-1.7-1L15 3.5h-4l-.4 2.5a7.6 7.6 0 0 0-1.7 1l-2.4-1-2 3.4L6.6 11a7.5 7.5 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7.6 7.6 0 0 0 1.7 1l.4 2.5h4l.4-2.5a7.6 7.6 0 0 0 1.7-1l2.4 1 2-3.4z" />,
 }
 
@@ -71,7 +72,8 @@ function Chart() {
   )
 }
 
-export function DashSidebar({ active = 'Dashboard' }: { active?: string }) {
+export function DashSidebar({ active = 'Dashboard', withCra = false }: { active?: string; withCra?: boolean }) {
+  const items = withCra ? [...sideNav.slice(0, 7), { label: 'CRA Shield', icon: 'cra' as const }, ...sideNav.slice(7)] : sideNav
   return (
     <aside className="dd-side" aria-hidden="true">
       <div className="dd-side__logo">
@@ -79,7 +81,7 @@ export function DashSidebar({ active = 'Dashboard' }: { active?: string }) {
         <span>DealerSuite</span>
       </div>
       <ul>
-        {sideNav.map((n) => (
+        {items.map((n) => (
           <li key={n.label} className={n.label === active ? 'is-active' : ''}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
               {ico[n.icon]}

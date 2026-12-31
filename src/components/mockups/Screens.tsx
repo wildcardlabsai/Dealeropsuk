@@ -45,7 +45,7 @@ function App({ active, label, children, interactive = false }: { active: string;
   // Interactive screens contain real controls, so they are a labelled group rather than an image.
   return (
     <div className="dd" role={interactive ? 'group' : 'img'} aria-label={label}>
-      <DashSidebar active={active} />
+      <DashSidebar active={active} withCra />
       <div className="dd-main scr">{children}</div>
     </div>
   )
@@ -384,6 +384,66 @@ export function FinanceScreen({ interactive = false }: { interactive?: boolean }
   )
 }
 
+/* ---------------- CRA Shield ---------------- */
+export function CraScreen() {
+  return (
+    <App active="CRA Shield" label="Illustrative CRA Shield case showing a fault reported 47 days after sale, the customer's likely rights, the dealer's likely position and suggested next steps">
+      <Head title="CRA Shield" sub="Case CRA-0112 · Fault reported">
+        <Tag tone="amber">General guidance</Tag>
+        <span className="scr-btn">Update case</span>
+      </Head>
+      <div className="scr-card scr-cra-case">
+        <div>
+          <small>Vehicle</small>
+          <b>Audi Q5 2.0 TDI quattro</b>
+        </div>
+        <div>
+          <small>Customer</small>
+          <b>Daniel Hughes</b>
+        </div>
+        <div>
+          <small>Sold</small>
+          <b>47 days ago</b>
+        </div>
+        <div>
+          <small>Reported fault</small>
+          <b>Gearbox warning light</b>
+        </div>
+      </div>
+      <div className="scr-cra-timeline" aria-hidden="true">
+        <span className="is-past">0–30 days</span>
+        <span className="is-now">30 days – 6 months</span>
+        <span>After 6 months</span>
+        <i style={{ ['--p' as string]: '36%' }} />
+      </div>
+      <div className="scr-grid scr-grid--cra">
+        <div className="scr-card">
+          <div className="scr-card__title">Customer’s likely position</div>
+          <ul className="scr-cra-list">
+            <li>Entitled to a repair or replacement first</li>
+            <li>Fault presumed present at delivery</li>
+            <li>Final right to reject if one repair fails</li>
+          </ul>
+        </div>
+        <div className="scr-card">
+          <div className="scr-card__title">Your likely position</div>
+          <ul className="scr-cra-list scr-cra-list--you">
+            <li>One opportunity to repair or replace</li>
+            <li>Inspect the vehicle and record findings</li>
+            <li>Deduction for use only on a final rejection</li>
+          </ul>
+        </div>
+        <div className="scr-card scr-cra-next">
+          <div className="scr-card__title">Suggested next steps</div>
+          <span className="is-done">Fault logged · 2 days ago</span>
+          <span>Book diagnostic inspection</span>
+          <span>Confirm remedy with customer in writing</span>
+        </div>
+      </div>
+    </App>
+  )
+}
+
 /* ---------------- Warranty Manager ---------------- */
 export function WarrantyScreen() {
   const rows = [
@@ -524,6 +584,7 @@ const screenMap: Record<ScreenKey, () => ReactNode> = {
   finance: () => <FinanceScreen />,
   warranty: () => <WarrantyScreen />,
   reports: () => <ReportsScreen />,
+  cra: () => <CraScreen />,
 }
 
 /** Renders the illustrative screen for a given module key. */

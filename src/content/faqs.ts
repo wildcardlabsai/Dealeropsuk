@@ -38,6 +38,10 @@ export const faqs: Faq[] = [
     a: 'Warranty Manager is designed to let you configure your own warranty packages, issue branded certificates, track expiry and record claims, as well as keep records of warranties provided by third parties. We will show you what is available today during your demonstration. Voluntary warranties do not replace a customer’s statutory rights.',
   },
   {
+    q: 'What is CRA Shield?',
+    a: 'CRA Shield is a Consumer Rights Act helper being developed for DealerSuite. When a customer reports a fault, you enter a few details about the sale and the problem, and it sets out the customer’s likely rights and your likely position at that point in time, with suggested next steps. It gives general guidance, not legal advice.',
+  },
+  {
     q: 'Can multiple staff use the platform?',
     a: 'DealerSuite is designed for dealership teams rather than a single user. The number of users and the access options available depend on your configuration, so we will confirm what your dealership needs before you sign up.',
   },
