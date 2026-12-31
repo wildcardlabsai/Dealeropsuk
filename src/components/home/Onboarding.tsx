@@ -12,7 +12,7 @@ export default function Onboarding() {
           <SectionHead
             id="onb-title"
             eyebrow="Onboarding"
-            title="Getting started with DealerOps."
+            title="Getting started with DealerSuite."
             lead="Moving to new dealership software should not mean starting from scratch on your own. Onboarding and setup support can be provided to help you configure the platform and bring your information across."
           />
           <p className="onb__note">

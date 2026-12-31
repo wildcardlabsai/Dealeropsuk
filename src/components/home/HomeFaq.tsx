@@ -13,7 +13,7 @@ export default function HomeFaq() {
             id="faq-title"
             eyebrow="FAQs"
             title="Questions dealers ask us."
-            lead="Straight answers about what DealerOps is, how it works and how to get started. If your question is not here, just ask."
+            lead="Straight answers about what DealerSuite is, how it works and how to get started. If your question is not here, just ask."
           />
           <div className="faq-side">
             <Link to="/resources/faqs" className="arrow-link">

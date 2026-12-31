@@ -22,12 +22,6 @@
   display: inline-flex;
   padding-top: calc(2 * var(--u));
 }
-.header__logo .logo__mark {
-  width: calc(31 * var(--u));
-}
-.header__logo .logo__word {
-  font-size: calc(22.5 * var(--u));
-}
 .header__nav {
   margin-left: calc(71 * var(--u));
 }

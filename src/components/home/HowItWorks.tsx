@@ -77,7 +77,7 @@ const steps = [
           <Check /> Sales documents
         </span>
         <span>
-          <Check /> Warranty DO-W-24017
+          <Check /> Warranty DS-W-24017
         </span>
       </div>
     ),
@@ -91,9 +91,9 @@ export default function HowItWorks() {
         <div className="hiw__head">
           <SectionHead
             id="hiw-title"
-            eyebrow="How DealerOps works"
+            eyebrow="How DealerSuite works"
             title="One vehicle. One connected journey."
-            lead="From acquiring and advertising vehicles to managing enquiries, completing sales and issuing warranties, DealerOps brings your dealership workflow together."
+            lead="From acquiring and advertising vehicles to managing enquiries, completing sales and issuing warranties, DealerSuite brings your dealership workflow together."
           />
           <Link to="/platform" className="arrow-link">
             See the full platform <ArrowRight />

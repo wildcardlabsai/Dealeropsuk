@@ -9,7 +9,7 @@ export const nav: NavItem[] = [
     label: 'Platform',
     to: '/platform',
     children: [
-      { label: 'Platform overview', to: '/platform', text: 'How DealerOps connects your dealership.' },
+      { label: 'Platform overview', to: '/platform', text: 'How DealerSuite connects your dealership.' },
       { label: 'All features', to: '/features', text: 'Every module at a glance.' },
       ...features.map((f) => ({ label: f.name, to: `/features/${f.slug}`, text: f.short })),
     ],
@@ -30,7 +30,7 @@ export const nav: NavItem[] = [
     label: 'Company',
     to: '/about',
     children: [
-      { label: 'About DealerOps', to: '/about' },
+      { label: 'About DealerSuite', to: '/about' },
       { label: 'Contact', to: '/contact' },
       { label: 'Book a Demo', to: '/book-a-demo' },
     ],
@@ -59,7 +59,7 @@ export const footerColumns: { title: string; links: [string, string][] }[] = [
   {
     title: 'Company',
     links: [
-      ['About DealerOps', '/about'],
+      ['About DealerSuite', '/about'],
       ['Contact', '/contact'],
       ['Book a Demo', '/book-a-demo'],
       ['Resources', '/resources'],

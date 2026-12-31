@@ -1,6 +1,6 @@
-# DealerOps website
+# DealerSuite website
 
-Marketing website for DealerOps — the connected DMS, bespoke dealer website and integrations platform for
+Marketing website for DealerSuite — the connected DMS, bespoke dealer website and integrations platform for
 independent UK car dealers.
 
 Built with Vite + React + TypeScript and plain CSS. No UI framework and no router dependency.
@@ -133,7 +133,7 @@ The site avoids invented testimonials, customers, partnerships, prices, statisti
 details. Product screens and example websites are labelled as illustrative and use fictional dealerships. Module pages
 carry a note that availability varies by module and package; capability copy uses "designed to" wording where
 a feature has not been confirmed as live.
-The finance pages state that DealerOps does not arrange finance or hold FCA authorisation, and the warranty
+The finance pages state that DealerSuite does not arrange finance or hold FCA authorisation, and the warranty
 pages state that voluntary warranties do not replace statutory rights.
 
 ## Image credits

@@ -17,7 +17,7 @@ export default function Integrations() {
             Connecting with the tools you use
           </h2>
           <p>
-            DealerOps is designed to connect with automotive platforms and business tools. Each connection has its own
+            DealerSuite is designed to connect with automotive platforms and business tools. Each connection has its own
             status.{' '}
             <Link to="/integrations" className="integ__more">
               See integration status <ArrowRight />

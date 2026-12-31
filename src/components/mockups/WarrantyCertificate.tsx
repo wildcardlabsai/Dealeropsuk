@@ -16,7 +16,7 @@ export default function WarrantyCertificate() {
             </div>
             <div className="wcert__ref">
               <small>Warranty reference</small>
-              <b>DO-W-24017</b>
+              <b>DS-W-24017</b>
             </div>
           </header>
           <h3 className="wcert__title">Certificate of Warranty</h3>

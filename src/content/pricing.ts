@@ -36,7 +36,7 @@ export const packages: Package[] = [
   {
     name: 'Complete',
     summary: 'For dealerships wanting a broader connected platform, bespoke website and additional services.',
-    idealFor: 'Dealers who want DealerOps across the whole business.',
+    idealFor: 'Dealers who want DealerSuite across the whole business.',
   },
 ]
 

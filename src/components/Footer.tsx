@@ -20,7 +20,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer__inner">
         <div className="footer__brand">
-          <Link to="/" aria-label="DealerOps home">
+          <Link to="/" aria-label="DealerSuite home">
             <Logo />
           </Link>
           <p>The dealership platform for independent car dealers.</p>
@@ -28,7 +28,7 @@ export default function Footer() {
             <ul className="footer__social">
               {activeSocials.map(({ key, label, Icon }) => (
                 <li key={key}>
-                  <a href={social[key]} aria-label={`DealerOps on ${label}`} rel="noopener noreferrer" target="_blank">
+                  <a href={social[key]} aria-label={`DealerSuite on ${label}`} rel="noopener noreferrer" target="_blank">
                     <Icon />
                   </a>
                 </li>
@@ -80,8 +80,8 @@ export default function Footer() {
       </div>
       <div className="footer__legal">
         <div className="footer__legal-inner">
-          <span>© {year} DealerOps. All rights reserved.</span>
-          <span>DealerOps is a software provider and does not sell vehicles or arrange finance.</span>
+          <span>© {year} DealerSuite. All rights reserved.</span>
+          <span>DealerSuite is a software provider and does not sell vehicles or arrange finance.</span>
         </div>
       </div>
     </footer>

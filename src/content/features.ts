@@ -1,5 +1,5 @@
 /**
- * DealerOps product modules.
+ * DealerSuite product modules.
  * Copy describes what each module is designed to do. Where something is planned
  * rather than live, set `availability` so the page labels it honestly.
  */
@@ -36,7 +36,7 @@ export const features: Feature[] = [
     lead: 'Keep specifications, photographs, purchase details, preparation costs and pricing together, so everyone in the dealership is working from the same information.',
     metaTitle: 'Vehicle Stock Management for Independent Dealers',
     metaDescription:
-      'DealerOps Stock Management keeps specifications, photographs, purchase costs, preparation and pricing in one central vehicle record for independent car dealers.',
+      'DealerSuite Stock Management keeps specifications, photographs, purchase costs, preparation and pricing in one central vehicle record for independent car dealers.',
     screen: 'stock',
     availability: '',
     capabilities: [
@@ -54,7 +54,7 @@ export const features: Feature[] = [
       heading: 'Why a single vehicle record matters',
       paragraphs: [
         'In many dealerships, vehicle information lives in several places: a spreadsheet for costs, a folder of photographs, an advertising portal and a notebook for preparation work. Every copy is another chance for something to be out of date.',
-        'DealerOps starts with one record per vehicle. Pricing, photographs and status are entered once and reused across your website, advertising and sales process, so changes only need to be made in one place.',
+        'DealerSuite starts with one record per vehicle. Pricing, photographs and status are entered once and reused across your website, advertising and sales process, so changes only need to be made in one place.',
       ],
     },
     workflow: ['Vehicle acquired', 'Record created', 'Preparation logged', 'Priced and photographed', 'Ready to advertise'],
@@ -65,10 +65,10 @@ export const features: Feature[] = [
     icon: 'broadcast',
     short: 'Manage where each vehicle is advertised from one place.',
     title: 'Advertise from one place.',
-    lead: 'StockSync is the DealerOps approach to centralised vehicle advertising: manage listing information once and control where each vehicle appears.',
+    lead: 'StockSync is the DealerSuite approach to centralised vehicle advertising: manage listing information once and control where each vehicle appears.',
     metaTitle: 'StockSync – Centralised Vehicle Advertising',
     metaDescription:
-      'StockSync is the DealerOps approach to centralised vehicle advertising: manage listings, publishing destinations, advertising status and stock updates from one place.',
+      'StockSync is the DealerSuite approach to centralised vehicle advertising: manage listings, publishing destinations, advertising status and stock updates from one place.',
     screen: 'stocksync',
     availability: '',
     capabilities: [
@@ -82,7 +82,7 @@ export const features: Feature[] = [
     story: {
       heading: 'Your website first, then the destinations you choose',
       paragraphs: [
-        'Every DealerOps website is designed to display stock directly from the vehicle record. Third-party marketplaces are a different matter: each requires its own agreement, data access and approval.',
+        'Every DealerSuite website is designed to display stock directly from the vehicle record. Third-party marketplaces are a different matter: each requires its own agreement, data access and approval.',
         'We list the destinations StockSync is designed to work with on our integrations page, together with an honest status for each. Where a connection is not yet available, we will tell you during your demonstration rather than imply that it is.',
       ],
     },
@@ -97,7 +97,7 @@ export const features: Feature[] = [
     lead: 'Bring enquiries, customer records, follow-ups, appointments, test drives and deals into one connected sales workflow.',
     metaTitle: 'Dealership CRM & Sales Management',
     metaDescription:
-      'DealerOps CRM & Sales brings customer enquiries, records, follow-up tasks, appointments, test drives and deal management together for independent dealerships.',
+      'DealerSuite CRM & Sales brings customer enquiries, records, follow-up tasks, appointments, test drives and deal management together for independent dealerships.',
     screen: 'crm',
     availability: '',
     capabilities: [
@@ -115,7 +115,7 @@ export const features: Feature[] = [
       heading: 'Enquiries are only valuable if they are followed up',
       paragraphs: [
         'Enquiries arrive by phone, email, website forms and walk-ins, often to different people. Without one place to see them, it is easy for a good lead to go cold.',
-        'DealerOps links each enquiry to a customer and a vehicle, so your team can see what has been said, what happens next and which deals are close to completion.',
+        'DealerSuite links each enquiry to a customer and a vehicle, so your team can see what has been said, what happens next and which deals are close to completion.',
       ],
     },
     workflow: ['Enquiry received', 'Customer contacted', 'Appointment or test drive', 'Deal agreed', 'Sale completed'],
@@ -129,7 +129,7 @@ export const features: Feature[] = [
     lead: 'Display configurable finance information on your website, run illustrative calculations in the DMS and connect with supported finance partners where an integration exists.',
     metaTitle: 'Finance Tools for Dealership Websites and DMS',
     metaDescription:
-      'Finance tools in DealerOps: configurable website finance calculators, DMS finance calculations and handoffs to supported finance partners. DealerOps does not arrange regulated finance.',
+      'Finance tools in DealerSuite: configurable website finance calculators, DMS finance calculations and handoffs to supported finance partners. DealerSuite does not arrange regulated finance.',
     screen: 'finance',
     availability: '',
     capabilities: [
@@ -143,7 +143,7 @@ export const features: Feature[] = [
     story: {
       heading: 'Technology for presenting finance — not a lender or broker',
       paragraphs: [
-        'DealerOps provides software that helps dealerships display finance information and connect with their chosen finance partners. DealerOps does not lend money, arrange or broker credit, and does not hold FCA authorisation to do so.',
+        'DealerSuite provides software that helps dealerships display finance information and connect with their chosen finance partners. DealerSuite does not lend money, arrange or broker credit, and does not hold FCA authorisation to do so.',
         'Any finance figures produced by a calculator are illustrations only. Regulated finance must be arranged by appropriately authorised firms, and dealerships remain responsible for their own regulatory obligations, including how finance is promoted.',
       ],
     },
@@ -158,7 +158,7 @@ export const features: Feature[] = [
     lead: 'Configure your own warranty packages, issue branded certificates linked to the customer and vehicle, and keep track of expiry dates and claims.',
     metaTitle: 'Warranty Manager for Car Dealers',
     metaDescription:
-      'DealerOps Warranty Manager helps dealers configure warranty packages, issue branded PDF certificates, track expiry dates, manage claims and keep third-party warranty records.',
+      'DealerSuite Warranty Manager helps dealers configure warranty packages, issue branded PDF certificates, track expiry dates, manage claims and keep third-party warranty records.',
     screen: 'warranty',
     availability: '',
     capabilities: [
@@ -189,10 +189,10 @@ export const features: Feature[] = [
     icon: 'chart',
     short: 'Understand stock, sales and profitability at a glance.',
     title: 'See how your dealership is really performing.',
-    lead: 'Because stock, sales and costs live in the same platform, DealerOps can turn everyday activity into clear reports on stock, profit and performance.',
+    lead: 'Because stock, sales and costs live in the same platform, DealerSuite can turn everyday activity into clear reports on stock, profit and performance.',
     metaTitle: 'Dealership Reporting & Business Insights',
     metaDescription:
-      'DealerOps Reporting shows stock levels, stock ageing, vehicle profitability, sales performance, gross profit and enquiry conversion for independent dealerships.',
+      'DealerSuite Reporting shows stock levels, stock ageing, vehicle profitability, sales performance, gross profit and enquiry conversion for independent dealerships.',
     screen: 'reports',
     availability: '',
     capabilities: [
@@ -209,7 +209,7 @@ export const features: Feature[] = [
       heading: 'Reports built from the work you already do',
       paragraphs: [
         'Good decisions depend on reliable numbers, but pulling them together from several systems takes time that most independent dealers do not have.',
-        'In DealerOps, reporting draws on the same vehicle, enquiry and sales records your team uses every day, so the figures reflect what is actually happening in the business.',
+        'In DealerSuite, reporting draws on the same vehicle, enquiry and sales records your team uses every day, so the figures reflect what is actually happening in the business.',
       ],
     },
     workflow: ['Stock recorded', 'Costs logged', 'Sales completed', 'Data combined', 'Reports ready'],

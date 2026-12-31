@@ -76,7 +76,7 @@ export default function Contact() {
       <PageHero
         layout="text"
         crumbs={[{ label: 'Contact' }]}
-        eyebrow="Contact DealerOps"
+        eyebrow="Contact DealerSuite"
         title={
           <>
             Let’s talk about <em>your dealership.</em>
@@ -128,7 +128,7 @@ export default function Contact() {
             <div className="fp-aside__block fp-aside__block--dark">
               <Calendar />
               <h2>Want to see the platform?</h2>
-              <p>Book a personalised demonstration and we’ll show you the parts of DealerOps that matter to your dealership.</p>
+              <p>Book a personalised demonstration and we’ll show you the parts of DealerSuite that matter to your dealership.</p>
               <Link to="/book-a-demo" className="btn btn--primary">
                 Book a Demo <ArrowRight />
               </Link>

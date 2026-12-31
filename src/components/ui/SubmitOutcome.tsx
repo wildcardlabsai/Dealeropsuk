@@ -30,7 +30,7 @@ export default function SubmitOutcome({ result, sentText }: { result: SubmitResu
     return (
       <FormNotice kind="info">
         <strong>Your details have not been sent.</strong> Online submissions are not switched on for this website yet, so nothing has been delivered to
-        DealerOps. Your answers are still in the form.{direct}
+        DealerSuite. Your answers are still in the form.{direct}
       </FormNotice>
     )
   return (

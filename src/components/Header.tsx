@@ -57,8 +57,8 @@ export default function Header() {
   return (
     <header className={`header${scrolled ? ' header--scrolled' : ''}${open ? ' header--open' : ''}`}>
       <div className="header__inner">
-        <Link to="/" className="header__logo" aria-label="DealerOps home">
-          <Logo />
+        <Link to="/" className="header__logo" aria-label="DealerSuite home">
+          <Logo eager />
         </Link>
 
         <nav className="header__nav" aria-label="Main">

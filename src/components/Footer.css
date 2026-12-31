@@ -14,11 +14,8 @@
   border-right: 1px solid rgba(255, 255, 255, 0.28);
   margin: 0 0 calc(4 * var(--u));
 }
-.footer__brand .logo__mark {
-  width: calc(31 * var(--u));
-}
-.footer__brand .logo__word {
-  font-size: calc(22.5 * var(--u));
+.footer__brand .logo__img {
+  height: calc(25 * var(--u));
 }
 .footer__brand p {
   margin-top: calc(12 * var(--u));

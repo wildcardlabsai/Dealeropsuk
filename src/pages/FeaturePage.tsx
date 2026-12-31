@@ -95,9 +95,9 @@ function Extra({ f }: { f: Feature }) {
               <p>Where a supported integration exists, hand off to your chosen finance partner and keep track of progress.</p>
             </li>
           </ul>
-          <Notice title="DealerOps does not arrange finance">
+          <Notice title="DealerSuite does not arrange finance">
             <p>
-              DealerOps is a software provider. It does not lend money, arrange or broker credit, or hold FCA authorisation to do so. Any regulated finance
+              DealerSuite is a software provider. It does not lend money, arrange or broker credit, or hold FCA authorisation to do so. Any regulated finance
               activity is carried out by the dealership and its finance partners under their own permissions. Calculators show illustrative figures only and
               are not a quotation or an offer of finance.
             </p>
@@ -107,7 +107,7 @@ function Extra({ f }: { f: Feature }) {
     )
   if (f.slug === 'stocksync') {
     const ads = integrations.filter((i) => i.category === 'advertising')
-    const site = integrationByName('DealerOps stock feed')?.status ?? 'enquire'
+    const site = integrationByName('DealerSuite stock feed')?.status ?? 'enquire'
     return (
       <section className="section section--pale" aria-labelledby="fx-title">
         <div className="wrap split split--top">
@@ -115,7 +115,7 @@ function Extra({ f }: { f: Feature }) {
             id="fx-title"
             eyebrow="Destinations"
             title="Honest about where StockSync can publish."
-            lead="Your DealerOps website is designed to display stock from your vehicle records. Third-party marketplaces each need their own agreement and technical access, so we show the current status of each rather than implying a live connection."
+            lead="Your DealerSuite website is designed to display stock from your vehicle records. Third-party marketplaces each need their own agreement and technical access, so we show the current status of each rather than implying a live connection."
           />
           <div>
             <table className="tbl fx-status">
@@ -127,7 +127,7 @@ function Extra({ f }: { f: Feature }) {
               </thead>
               <tbody>
                 <tr>
-                  <td>Your DealerOps website</td>
+                  <td>Your DealerSuite website</td>
                   <td>
                     <span className={`pill pill--${site}`}>{statusLabels[site]}</span>
                   </td>
@@ -253,7 +253,7 @@ export default function FeaturePage({ slug }: { slug: string }) {
         </div>
       </section>
 
-      <CtaBanner title={`See ${f.name} in a DealerOps demo.`} />
+      <CtaBanner title={`See ${f.name} in a DealerSuite demo.`} />
     </>
   )
 }

@@ -29,15 +29,15 @@ const compare = {
 const process = [
   { title: 'Discovery', text: 'We learn about your dealership, your customers, the stock you sell and the websites you admire.' },
   { title: 'Design', text: 'We create a design around your brand and share it with you for feedback before anything is built.' },
-  { title: 'Build and connect', text: 'The site is built and connected to your DealerOps stock, enquiries and finance information.' },
+  { title: 'Build and connect', text: 'The site is built and connected to your DealerSuite stock, enquiries and finance information.' },
   { title: 'Review', text: 'You review the site across desktop and mobile, and we refine content and details with you.' },
-  { title: 'Launch', text: 'We help connect your domain and launch, then the site keeps itself up to date from DealerOps.' },
+  { title: 'Launch', text: 'We help connect your domain and launch, then the site keeps itself up to date from DealerSuite.' },
 ]
 
 const connected = [
-  { icon: Car, title: 'Stock from your records', text: 'Vehicles you mark as on sale in DealerOps are designed to appear on your website with their photos, specification and price.' },
+  { icon: Car, title: 'Stock from your records', text: 'Vehicles you mark as on sale in DealerSuite are designed to appear on your website with their photos, specification and price.' },
   { icon: Layers, title: 'Changes made once', text: 'Updating a price or marking a vehicle as sold in the DMS is designed to update the website too, with no separate website admin.' },
-  { icon: Message, title: 'Enquiries flow into the CRM', text: 'Website enquiries are designed to arrive in DealerOps linked to the vehicle, ready to be followed up.' },
+  { icon: Message, title: 'Enquiries flow into the CRM', text: 'Website enquiries are designed to arrive in DealerSuite linked to the vehicle, ready to be followed up.' },
   { icon: Pound, title: 'Finance where configured', text: 'Show the finance information and supported calculators you choose to use on vehicle pages.' },
 ]
 
@@ -52,7 +52,7 @@ export default function Websites() {
             Your dealership deserves <em>its own website.</em>
           </>
         }
-        lead="Professionally designed dealership websites, connected to the stock and information you manage in DealerOps."
+        lead="Professionally designed dealership websites, connected to the stock and information you manage in DealerSuite."
         actions={
           <>
             <Link to="/book-a-demo" className="btn btn--primary">
@@ -73,7 +73,7 @@ export default function Websites() {
               id="ws-why"
               eyebrow="Bespoke, not off the shelf"
               title="Designed for your dealership, not for everyone’s."
-              lead="A dealership website is often the first impression a buyer has of your business. We design each DealerOps website from the ground up around your brand, while the platform underneath keeps your stock, enquiries and finance information connected."
+              lead="A dealership website is often the first impression a buyer has of your business. We design each DealerSuite website from the ground up around your brand, while the platform underneath keeps your stock, enquiries and finance information connected."
             />
             <div className="ws-compare">
               <div className="ws-compare__col">
@@ -87,7 +87,7 @@ export default function Websites() {
                 </ul>
               </div>
               <div className="ws-compare__col ws-compare__col--us">
-                <h3>Bespoke DealerOps website</h3>
+                <h3>Bespoke DealerSuite website</h3>
                 <ul>
                   {compare.bespoke.map((t) => (
                     <li key={t}>
@@ -121,7 +121,7 @@ export default function Websites() {
             id="ws-features"
             eyebrow="What’s included"
             title="Everything a modern dealer website needs."
-            lead="Every DealerOps website is built on the same connected foundation. Exactly what is included depends on your package and requirements."
+            lead="Every DealerSuite website is built on the same connected foundation. Exactly what is included depends on your package and requirements."
           />
           <ul className="caps caps--4">
             {websiteFeatures.map(({ icon: Icon, title, text }) => (
@@ -147,7 +147,7 @@ export default function Websites() {
               tone="light"
               eyebrow="Connected to your DMS"
               title="Your website and your DMS, working as one."
-              lead="Because your website is part of DealerOps, it works from the same vehicle records your team uses every day."
+              lead="Because your website is part of DealerSuite, it works from the same vehicle records your team uses every day."
             />
             <ul className="caps caps--2 ws-dms__caps">
               {connected.map(({ icon: Icon, title, text }) => (

@@ -15,7 +15,7 @@ export default function WebsiteShowcase() {
           </h2>
           <p className="webs__text">
             Stand out online with a custom-designed website that showcases your stock, builds trust and generates more
-            enquiries — fully connected to your DealerOps DMS.
+            enquiries — fully connected to your DealerSuite DMS.
           </p>
           <Link to="/websites#examples" className="arrow-link">
             View Website Examples <ArrowRight />

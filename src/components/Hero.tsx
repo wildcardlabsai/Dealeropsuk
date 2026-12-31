@@ -14,7 +14,7 @@ export default function Hero() {
         <div className="hero__copy">
           <p className="eyebrow eyebrow--light">The Dealership Platform</p>
           <h1 id="hero-title" className="hero__title">
-            Run, manage and grow your dealership with <span>DealerOps.</span>
+            Run, manage and grow your dealership with <span>DealerSuite.</span>
           </h1>
           <p className="hero__lead">
             An integrated DMS, bespoke website and powerful integrations, built for independent car dealers.

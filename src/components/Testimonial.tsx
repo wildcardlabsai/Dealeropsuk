@@ -21,11 +21,11 @@ export default function Testimonial() {
             Built for independent dealers.
           </h2>
           <p className="testi__text">
-            Not a franchise-group system cut down to size. DealerOps is designed around small teams, varied stock and
+            Not a franchise-group system cut down to size. DealerSuite is designed around small teams, varied stock and
             owners who wear several hats.
           </p>
           <Link to="/about" className="testi__link">
-            About DealerOps <ArrowRight />
+            About DealerSuite <ArrowRight />
           </Link>
         </div>
       </div>

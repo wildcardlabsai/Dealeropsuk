@@ -14,7 +14,7 @@ import './PlatformPreview.css'
  */
 export default function PlatformPreview({
   title = 'Explore the modules.',
-  lead = 'Each part of DealerOps has its own workspace, built on the same records. Choose a module to see an example of its interface.',
+  lead = 'Each part of DealerSuite has its own workspace, built on the same records. Choose a module to see an example of its interface.',
 }: {
   title?: string
   lead?: string
@@ -35,7 +35,7 @@ export default function PlatformPreview({
       <div className="wrap">
         <SectionHead id="pprev-title" tone="light" eyebrow="Inside the software" title={title} lead={lead} />
         <div className="pprev__body">
-          <div className="pprev__tabs" role="tablist" aria-label="DealerOps modules" aria-orientation="vertical" onKeyDown={onKey}>
+          <div className="pprev__tabs" role="tablist" aria-label="DealerSuite modules" aria-orientation="vertical" onKeyDown={onKey}>
             {features.map((t, i) => {
               const Icon = featureIcons[t.icon]
               return (
@@ -61,7 +61,7 @@ export default function PlatformPreview({
             })}
           </div>
           <div id="pprev-panel" role="tabpanel" aria-labelledby={`pprev-tab-${f.slug}`} className="pprev__panel">
-            <ScreenFrame key={f.slug} title={`DealerOps — ${f.name}`}>
+            <ScreenFrame key={f.slug} title={`DealerSuite — ${f.name}`}>
               {f.slug === 'finance' ? <FinanceScreen /> : <AppScreen screen={f.screen} />}
             </ScreenFrame>
             <Link to={`/features/${f.slug}`} className="arrow-link arrow-link--light pprev__more">

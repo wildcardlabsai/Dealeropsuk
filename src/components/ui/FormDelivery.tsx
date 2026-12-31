@@ -8,7 +8,7 @@ export function NotConnectedNotice({ endpoint }: { endpoint: string }) {
   return (
     <FormNotice kind="info">
       <strong>Online submissions are not switched on yet.</strong> You can fill in the form, but it will not be sent to
-      DealerOps until form delivery has been set up. We’ll tell you clearly when you submit.
+      DealerSuite until form delivery has been set up. We’ll tell you clearly when you submit.
     </FormNotice>
   )
 }

@@ -2,7 +2,7 @@ import { LogoMark } from './Logo'
 import './DealerDashboard.css'
 
 /**
- * Illustrative DealerOps dashboard rendered entirely in HTML/CSS/SVG.
+ * Illustrative DealerSuite dashboard rendered entirely in HTML/CSS/SVG.
  * Every size inside is in `em`, and the root font-size is derived from the
  * container width, so it scales crisply to whatever screen it sits in.
  */
@@ -76,7 +76,7 @@ export function DashSidebar({ active = 'Dashboard' }: { active?: string }) {
     <aside className="dd-side" aria-hidden="true">
       <div className="dd-side__logo">
         <LogoMark size={12} className="dd-side__mark" />
-        <span>DealerOps</span>
+        <span>DealerSuite</span>
       </div>
       <ul>
         {sideNav.map((n) => (
@@ -94,7 +94,7 @@ export function DashSidebar({ active = 'Dashboard' }: { active?: string }) {
 
 export default function DealerDashboard() {
   return (
-    <div className="dd" role="img" aria-label="Illustrative DealerOps dashboard showing vehicles in stock, new enquiries, sales this month, gross profit, a sales performance chart and a recent stock list">
+    <div className="dd" role="img" aria-label="Illustrative DealerSuite dashboard showing vehicles in stock, new enquiries, sales this month, gross profit, a sales performance chart and a recent stock list">
       <DashSidebar />
 
       <div className="dd-main" aria-hidden="true">

@@ -14,7 +14,7 @@ export default function Features() {
       <PageHero
         layout="text"
         crumbs={[{ label: 'Features' }]}
-        eyebrow="DealerOps features"
+        eyebrow="DealerSuite features"
         title={
           <>
             The tools to run <em>your dealership.</em>
@@ -35,7 +35,7 @@ export default function Features() {
         }
       />
 
-      <section className="section" aria-label="DealerOps modules">
+      <section className="section" aria-label="DealerSuite modules">
         <div className="wrap">
           <p className="status-note status-note--top">
             <Info aria-hidden="true" /> {productStatusNote}
@@ -71,7 +71,7 @@ export default function Features() {
         </div>
       </section>
 
-      <CtaBanner title="Want to see the modules in action?" text="We’ll walk you through the parts of DealerOps that matter most to your dealership." />
+      <CtaBanner title="Want to see the modules in action?" text="We’ll walk you through the parts of DealerSuite that matter most to your dealership." />
     </>
   )
 }

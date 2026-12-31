@@ -47,13 +47,13 @@ export default function Platform() {
       <PageHero
         layout="stacked"
         crumbs={[{ label: 'Platform' }]}
-        eyebrow="The DealerOps platform"
+        eyebrow="The DealerSuite platform"
         title={
           <>
             Everything your dealership needs, <em>working together.</em>
           </>
         }
-        lead="DealerOps brings stock management, customer relationships, sales, finance, warranties and business reporting together in one connected dealership platform."
+        lead="DealerSuite brings stock management, customer relationships, sales, finance, warranties and business reporting together in one connected dealership platform."
         actions={
           <>
             <Link to="/book-a-demo" className="btn btn--primary">
@@ -84,7 +84,7 @@ export default function Platform() {
               for sales and warranties, and an accountant who pieces it all together later.
             </p>
             <p>
-              DealerOps is designed to replace that patchwork with one platform. Each vehicle has a single record that the rest of the system works from —
+              DealerSuite is designed to replace that patchwork with one platform. Each vehicle has a single record that the rest of the system works from —
               your website, advertising, enquiries, sales, finance information, warranties and reports all draw on the same information.
             </p>
             <ul className="ticks">
@@ -92,7 +92,7 @@ export default function Platform() {
                 <Check /> One login for stock, customers, sales and reporting
               </li>
               <li>
-                <Check /> Connected to your bespoke DealerOps website
+                <Check /> Connected to your bespoke DealerSuite website
               </li>
               <li>
                 <Check /> Designed for independent UK used car dealers
@@ -109,7 +109,7 @@ export default function Platform() {
             tone="light"
             eyebrow="The connected workflow"
             title="Follow a vehicle from forecourt to finished sale."
-            lead="Every stage of a vehicle’s life in your dealership happens in DealerOps, and each stage builds on the information captured in the last."
+            lead="Every stage of a vehicle’s life in your dealership happens in DealerSuite, and each stage builds on the information captured in the last."
           />
           <ol className="rail" style={{ ['--n' as string]: journey.length }}>
             {journey.map((s) => (
@@ -164,7 +164,7 @@ export default function Platform() {
           <div className="pl-closer">
             {closer.map((c) => (
               <article key={c.slug}>
-                <ScreenFrame title={`DealerOps — ${c.name}`}>
+                <ScreenFrame title={`DealerSuite — ${c.name}`}>
                   <AppScreen screen={c.screen} />
                 </ScreenFrame>
                 <h3>{c.name}</h3>
@@ -204,7 +204,7 @@ export default function Platform() {
             id="pl-who"
             eyebrow="Who it’s for"
             title="Designed for independent used car dealers."
-            lead="DealerOps is built for the way independent dealerships actually work — small teams, varied stock and owners who wear several hats."
+            lead="DealerSuite is built for the way independent dealerships actually work — small teams, varied stock and owners who wear several hats."
           />
           <div className="aud">
             <article>
@@ -220,7 +220,7 @@ export default function Platform() {
             <article>
               <Building />
               <h3>Dealers with more than one site</h3>
-              <p>Businesses with several locations can talk to us about how DealerOps could be configured around their structure.</p>
+              <p>Businesses with several locations can talk to us about how DealerSuite could be configured around their structure.</p>
             </article>
           </div>
         </div>

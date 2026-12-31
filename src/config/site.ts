@@ -5,7 +5,7 @@
 
 /** Public URL used for canonical links, Open Graph and the sitemap. */
 export const siteUrl = 'https://dealeropsuk.vercel.app'
-export const siteName = 'DealerOps'
+export const siteName = 'DealerSuite'
 export const defaultOgImage = '/og-image.jpg'
 
 export const contact = {
@@ -24,7 +24,7 @@ export const social: Record<'linkedin' | 'youtube' | 'facebook' | 'instagram', s
   instagram: '',
 }
 
-/** Customer login for the DealerOps application. Empty = link to support enquiry instead. */
+/** Customer login for the DealerSuite application. Empty = link to support enquiry instead. */
 export const appLoginUrl = ''
 
 /**
@@ -52,4 +52,4 @@ export const illustrativeNote = 'Illustrative interface with demonstration data'
  * each module's `availability` in src/content/features.ts as features go live.
  */
 export const productStatusNote =
-  'Module pages describe what each part of DealerOps is designed to do. Availability can vary by module and package, so we will confirm exactly what is available to your dealership during your demonstration.'
+  'Module pages describe what each part of DealerSuite is designed to do. Availability can vary by module and package, so we will confirm exactly what is available to your dealership during your demonstration.'

@@ -15,9 +15,9 @@ const problems = [
 
 const principles = [
   { icon: Users, title: 'Built for independents', text: 'We design for small, capable teams — not for large franchise groups with dedicated IT departments.' },
-  { icon: Layers, title: 'Connected by default', text: 'Each part of DealerOps shares information with the others, so work done once is reused everywhere.' },
+  { icon: Layers, title: 'Connected by default', text: 'Each part of DealerSuite shares information with the others, so work done once is reused everywhere.' },
   { icon: Search, title: 'Clear and practical', text: 'Software should make a busy day simpler. We favour clear screens and sensible workflows over feature lists.' },
-  { icon: Shield, title: 'Honest about what we do', text: 'We are clear about what DealerOps does today, what is in development and what depends on third parties.' },
+  { icon: Shield, title: 'Honest about what we do', text: 'We are clear about what DealerSuite does today, what is in development and what depends on third parties.' },
 ]
 
 export default function About() {
@@ -27,13 +27,13 @@ export default function About() {
         layout="split"
         image={{ src: '/images/about-showroom.webp', alt: 'Used cars displayed inside a modern dealership showroom' }}
         crumbs={[{ label: 'About' }]}
-        eyebrow="About DealerOps"
+        eyebrow="About DealerSuite"
         title={
           <>
             Technology built around the way <em>independent dealers work.</em>
           </>
         }
-        lead="DealerOps is a UK automotive technology platform for independent used car dealerships. We build the software; dealers run the business."
+        lead="DealerSuite is a UK automotive technology platform for independent used car dealerships. We build the software; dealers run the business."
         actions={
           <Link to="/book-a-demo" className="btn btn--primary">
             Book a Demo <ArrowRight />
@@ -50,12 +50,12 @@ export default function About() {
               software available to them is often fragmented, designed for much larger businesses, or both.
             </p>
             <p>
-              DealerOps exists to change that. We are building a platform that brings together stock management, a bespoke dealership website, advertising,
+              DealerSuite exists to change that. We are building a platform that brings together stock management, a bespoke dealership website, advertising,
               customer enquiries, sales, finance information, warranties and reporting, so that the information a dealer captures once can be used across
               the whole business.
             </p>
             <p>
-              DealerOps is a technology provider. We do not buy or sell vehicles, and we do not arrange finance. Our job is to give dealers better tools.
+              DealerSuite is a technology provider. We do not buy or sell vehicles, and we do not arrange finance. Our job is to give dealers better tools.
             </p>
           </div>
         </div>
@@ -107,7 +107,7 @@ export default function About() {
 
       <section className="section section--pale" aria-labelledby="ab-principles">
         <div className="wrap">
-          <SectionHead id="ab-principles" eyebrow="How we work" title="The principles behind DealerOps." />
+          <SectionHead id="ab-principles" eyebrow="How we work" title="The principles behind DealerSuite." />
           <div className="aud ab-principles">
             {principles.map(({ icon: Icon, title, text }) => (
               <article key={title}>
@@ -127,13 +127,13 @@ export default function About() {
             A more connected dealership experience — for dealers <em>and</em> the customers who buy from them.
           </h2>
           <p>
-            We believe independent dealers deserve software as good as the service they give their customers. Every part of DealerOps is shaped by that
+            We believe independent dealers deserve software as good as the service they give their customers. Every part of DealerSuite is shaped by that
             idea, and by the dealers who tell us what would make their day easier.
           </p>
         </div>
       </section>
 
-      <CtaBanner title="See what DealerOps could do for you." text="Arrange a no-obligation demonstration and tell us how your dealership works." />
+      <CtaBanner title="See what DealerSuite could do for you." text="Arrange a no-obligation demonstration and tell us how your dealership works." />
     </>
   )
 }

@@ -1,6 +1,6 @@
 /**
  * DEMONSTRATION INTERFACES
- * Illustrative DealerOps screens rendered in HTML/CSS with sample data.
+ * Illustrative DealerSuite screens rendered in HTML/CSS with sample data.
  * They show the intended product experience and are not screenshots of a
  * live system. All names, vehicles, registrations and figures are fictional.
  *
@@ -16,7 +16,7 @@ import './Screens.css'
 
 export function ScreenFrame({
   children,
-  title = 'DealerOps',
+  title = 'DealerSuite',
   caption = true,
   className = '',
 }: {
@@ -76,7 +76,7 @@ export function StockScreen() {
     ['Valet & photos', '£85'],
   ]
   return (
-    <App active="Stock" label="Illustrative DealerOps vehicle record for a BMW 3 Series, showing photographs, specification, costs, retail price and margin">
+    <App active="Stock" label="Illustrative DealerSuite vehicle record for a BMW 3 Series, showing photographs, specification, costs, retail price and margin">
       <Head title="BMW 3 Series 320i M Sport" sub="Stock no. 1048 · Added 12 days ago">
         <Tag tone="green">On sale</Tag>
         <span className="scr-btn">Edit vehicle</span>
@@ -376,7 +376,7 @@ export function FinanceScreen({ interactive = false }: { interactive?: boolean }
           </dl>
           <p>
             Example figures only. Not a quote or offer of finance. Finance is subject to status and provided by authorised
-            lenders, not DealerOps.
+            lenders, not DealerSuite.
           </p>
         </div>
       </div>
@@ -387,11 +387,11 @@ export function FinanceScreen({ interactive = false }: { interactive?: boolean }
 /* ---------------- Warranty Manager ---------------- */
 export function WarrantyScreen() {
   const rows = [
-    ['DO-W-24017', 'Sarah Mitchell', 'BMW 3 Series', 'Gold · 12 months', '14 Jun 2026', ['Active', 'green']],
-    ['DO-W-24016', 'Tom Barker', 'Audi A7', 'Silver · 6 months', '02 Jan 2026', ['Expiring', 'amber']],
-    ['DO-W-24015', 'Amy Turner', 'BMW M4', 'Gold · 12 months', '28 May 2026', ['Claim open', 'violet']],
-    ['DO-W-24014', 'Mark Lowe', 'Tesla Model 3', 'Third-party', '11 Apr 2026', ['Active', 'green']],
-    ['DO-W-24013', 'Kate Ellis', 'Mini Cooper', 'Bronze · 3 months', '19 Oct 2025', ['Expired', 'grey']],
+    ['DS-W-24017', 'Sarah Mitchell', 'BMW 3 Series', 'Gold · 12 months', '14 Jun 2026', ['Active', 'green']],
+    ['DS-W-24016', 'Tom Barker', 'Audi A7', 'Silver · 6 months', '02 Jan 2026', ['Expiring', 'amber']],
+    ['DS-W-24015', 'Amy Turner', 'BMW M4', 'Gold · 12 months', '28 May 2026', ['Claim open', 'violet']],
+    ['DS-W-24014', 'Mark Lowe', 'Tesla Model 3', 'Third-party', '11 Apr 2026', ['Active', 'green']],
+    ['DS-W-24013', 'Kate Ellis', 'Mini Cooper', 'Bronze · 3 months', '19 Oct 2025', ['Expired', 'grey']],
   ] as const
   return (
     <App active="Warranties" label="Illustrative Warranty Manager dashboard showing active warranties, expiring cover, open claims and a list of issued warranties">

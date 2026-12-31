@@ -34,7 +34,7 @@ export default function IntegrationsPage() {
             Connect the tools your dealership <em>already uses.</em>
           </>
         }
-        lead="DealerOps is designed to connect your dealership operations with the advertising, finance, business and website services you rely on. This directory shows the honest status of each connection."
+        lead="DealerSuite is designed to connect your dealership operations with the advertising, finance, business and website services you rely on. This directory shows the honest status of each connection."
         actions={
           <>
             <Link to="/contact?enquiry=integrations" className="btn btn--primary">

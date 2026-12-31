@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DealerOps design system
+   DealerSuite design system
    --------------------------------------------------------------------------
    Desktop layout is authored against the 1024px-wide reference design.
    `--u` is one "reference pixel": on desktop it scales with the viewport
@@ -146,15 +146,10 @@ ul {
   gap: calc(8 * var(--u));
   line-height: 1;
 }
-.logo__mark {
-  width: calc(36 * var(--u));
-  height: auto;
-  flex: none;
-}
-.logo__word {
-  font-weight: 700;
-  font-size: calc(24 * var(--u));
-  letter-spacing: -0.025em;
+.logo__img {
+  display: block;
+  width: auto;
+  height: calc(27 * var(--u));
 }
 
 /* ---------- Eyebrow label ---------- */
@@ -273,11 +268,8 @@ ul {
   .br-desk {
     display: none;
   }
-  .logo__mark {
-    width: 34px;
-  }
-  .logo__word {
-    font-size: 23px;
+  .logo__img {
+    height: 26px;
   }
   .eyebrow {
     font-size: 11px;

@@ -45,23 +45,23 @@ const organisationLd = {
   '@type': 'Organization',
   name: siteName,
   url: siteUrl,
-  logo: `${siteUrl}/favicon.svg`,
-  description: 'DealerOps is a UK automotive technology platform for independent used car dealerships.',
+  logo: `${siteUrl}/brand/dealersuite-icon-512.png`,
+  description: 'DealerSuite is a UK automotive technology platform for independent used car dealerships.',
 }
 
 export const routes: RouteDef[] = [
   {
     path: '/',
-    title: 'DealerOps — The dealership platform for independent car dealers',
+    title: 'DealerSuite — The dealership platform for independent car dealers',
     description:
-      'DealerOps brings a dealership management system, bespoke dealer websites and integrations together in one connected platform for independent UK used car dealers.',
+      'DealerSuite brings a dealership management system, bespoke dealer websites and integrations together in one connected platform for independent UK used car dealers.',
     render: () => <Home />,
     jsonLd: [organisationLd, faqLd(faqs)],
     sitemap: { priority: 1 },
   },
   {
     path: '/platform',
-    title: 'The DealerOps Platform',
+    title: 'The DealerSuite Platform',
     description:
       'One connected dealership platform for stock management, CRM, sales, finance information, warranties and reporting — built for independent used car dealers.',
     render: () => <Platform />,
@@ -72,7 +72,7 @@ export const routes: RouteDef[] = [
     path: '/features',
     title: 'Features — Dealership Management Tools',
     description:
-      'Explore the DealerOps modules: Stock Management, StockSync advertising, CRM & Sales, Finance, Warranty Manager and Reporting & Insights.',
+      'Explore the DealerSuite modules: Stock Management, StockSync advertising, CRM & Sales, Finance, Warranty Manager and Reporting & Insights.',
     render: () => <Features />,
     crumbs: [{ name: 'Features', path: '/features' }],
     sitemap: { priority: 0.9 },
@@ -92,7 +92,7 @@ export const routes: RouteDef[] = [
     path: '/websites',
     title: 'Bespoke Dealership Websites',
     description:
-      'Professionally designed, bespoke dealership websites connected to your DealerOps stock, enquiries and finance information. Custom domains and mobile-first design.',
+      'Professionally designed, bespoke dealership websites connected to your DealerSuite stock, enquiries and finance information. Custom domains and mobile-first design.',
     render: () => <Websites />,
     image: '/images/site-premium.webp',
     crumbs: [{ name: 'Websites', path: '/websites' }],
@@ -102,7 +102,7 @@ export const routes: RouteDef[] = [
   ...siteExamples.map<RouteDef>((s) => ({
     path: `/websites/examples/${s.key}`,
     title: `${s.name} – Example Dealership Website Design`,
-    description: `A fictional example of a DealerOps bespoke website: ${s.style.toLowerCase()}. ${s.text}`,
+    description: `A fictional example of a DealerSuite bespoke website: ${s.style.toLowerCase()}. ${s.text}`,
     render: () => <WebsiteExample site={s.key} />,
     image: s.key === 'traditional' ? undefined : `/images/site-${s.key}.webp`,
     crumbs: [
@@ -115,7 +115,7 @@ export const routes: RouteDef[] = [
     path: '/integrations',
     title: 'Integrations Directory',
     description:
-      'See how DealerOps is designed to connect with vehicle advertising, finance, business and website services — with an honest status for every integration.',
+      'See how DealerSuite is designed to connect with vehicle advertising, finance, business and website services — with an honest status for every integration.',
     render: () => <IntegrationsPage />,
     crumbs: [{ name: 'Integrations', path: '/integrations' }],
     sitemap: { priority: 0.8 },
@@ -124,7 +124,7 @@ export const routes: RouteDef[] = [
     path: '/pricing',
     title: 'Pricing — Packages for Independent Dealers',
     description:
-      'DealerOps packages are configured around your dealership: stock size, modules, website, locations and integrations. Discuss your requirements or book a demo.',
+      'DealerSuite packages are configured around your dealership: stock size, modules, website, locations and integrations. Discuss your requirements or book a demo.',
     render: () => <Pricing />,
     crumbs: [{ name: 'Pricing', path: '/pricing' }],
     sitemap: { priority: 0.8 },
@@ -133,15 +133,15 @@ export const routes: RouteDef[] = [
     path: '/resources',
     title: 'Resources for Independent Car Dealers',
     description:
-      'Practical guides for independent car dealers on dealership software, stock management, enquiries, profitability and online presence, plus DealerOps FAQs.',
+      'Practical guides for independent car dealers on dealership software, stock management, enquiries, profitability and online presence, plus DealerSuite FAQs.',
     render: () => <Resources />,
     crumbs: [{ name: 'Resources', path: '/resources' }],
     sitemap: { priority: 0.7 },
   },
   {
     path: '/resources/faqs',
-    title: 'DealerOps FAQs',
-    description: 'Answers to common questions about DealerOps: the platform, bespoke websites, integrations, finance, warranties and getting started.',
+    title: 'DealerSuite FAQs',
+    description: 'Answers to common questions about DealerSuite: the platform, bespoke websites, integrations, finance, warranties and getting started.',
     render: () => <ResourcesFaqs />,
     crumbs: [
       { name: 'Resources', path: '/resources' },
@@ -176,9 +176,9 @@ export const routes: RouteDef[] = [
   })),
   {
     path: '/about',
-    title: 'About DealerOps',
+    title: 'About DealerSuite',
     description:
-      'DealerOps builds connected software for independent used car dealerships — bringing stock, customers, sales, websites and reporting together in one platform.',
+      'DealerSuite builds connected software for independent used car dealerships — bringing stock, customers, sales, websites and reporting together in one platform.',
     render: () => <About />,
     image: '/images/about-showroom.webp',
     crumbs: [{ name: 'About', path: '/about' }],
@@ -186,9 +186,9 @@ export const routes: RouteDef[] = [
   },
   {
     path: '/contact',
-    title: 'Contact DealerOps',
+    title: 'Contact DealerSuite',
     description:
-      'Get in touch with DealerOps about dealership management software, bespoke dealer websites, integrations or support for existing customers.',
+      'Get in touch with DealerSuite about dealership management software, bespoke dealer websites, integrations or support for existing customers.',
     render: () => <Contact />,
     crumbs: [{ name: 'Contact', path: '/contact' }],
     sitemap: { priority: 0.6 },
@@ -197,7 +197,7 @@ export const routes: RouteDef[] = [
     path: '/book-a-demo',
     title: 'Book a Demo',
     description:
-      'Arrange a personalised, no-obligation DealerOps demonstration and see how a connected platform could support your independent dealership.',
+      'Arrange a personalised, no-obligation DealerSuite demonstration and see how a connected platform could support your independent dealership.',
     render: () => <BookDemo />,
     crumbs: [{ name: 'Book a Demo', path: '/book-a-demo' }],
     sitemap: { priority: 0.9 },

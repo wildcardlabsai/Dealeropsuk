@@ -21,7 +21,7 @@ export default function Resources() {
             Practical guides for <em>independent dealers.</em>
           </>
         }
-        lead="Straightforward advice on dealership software, stock, enquiries, profitability and your online presence — plus answers to common questions about DealerOps."
+        lead="Straightforward advice on dealership software, stock, enquiries, profitability and your online presence — plus answers to common questions about DealerSuite."
       />
 
       <section className="section" aria-labelledby="res-latest">
@@ -66,7 +66,7 @@ export default function Resources() {
                 <p className="res-meta">
                   <span>FAQs</span> {faqs.length + websiteFaqs.length} questions
                 </p>
-                <h3>DealerOps FAQs</h3>
+                <h3>DealerSuite FAQs</h3>
                 <p>Answers to common questions about the platform, websites, integrations and getting started.</p>
                 <span className="arrow-link arrow-link--light">
                   Read the FAQs <ArrowRight />

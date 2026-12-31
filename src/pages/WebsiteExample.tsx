@@ -26,7 +26,7 @@ export default function WebsiteExample({ site }: { site: string }) {
         <div className="wrap">
           <Info aria-hidden="true" />
           <p>
-            <b>{ex.name} is a fictional dealership.</b> This design was created by DealerOps to demonstrate the bespoke
+            <b>{ex.name} is a fictional dealership.</b> This design was created by DealerSuite to demonstrate the bespoke
             website service. The business, vehicles, prices and details shown do not exist.
           </p>
         </div>
@@ -37,7 +37,7 @@ export default function WebsiteExample({ site }: { site: string }) {
           <h2 id="wex-desktop" className="wex-label">
             Desktop preview
           </h2>
-          <BrowserFrame url={`${ex.key}-example.dealerops.demo`} className="wex-browser">
+          <BrowserFrame url={`${ex.key}-example.dealersuite.demo`} className="wex-browser">
             <SiteDesktop site={ex.key} />
           </BrowserFrame>
         </div>
@@ -72,7 +72,7 @@ export default function WebsiteExample({ site }: { site: string }) {
               ))}
             </ul>
             <p className="wex-connected">
-              Like every DealerOps website, this design is intended to draw its vehicles from the dealership’s DealerOps
+              Like every DealerSuite website, this design is intended to draw its vehicles from the dealership’s DealerSuite
               stock records. <Link to="/websites">How bespoke websites work</Link>
             </p>
           </div>
@@ -85,7 +85,7 @@ export default function WebsiteExample({ site }: { site: string }) {
           <div className="wex-others">
             {others.map((o) => (
               <Link key={o.key} to={`/websites/examples/${o.key}`} className="wex-other">
-                <BrowserFrame url={`${o.key}-example.dealerops.demo`}>
+                <BrowserFrame url={`${o.key}-example.dealersuite.demo`}>
                   <SiteDesktop site={o.key} />
                 </BrowserFrame>
                 <span className="wex-other__text">

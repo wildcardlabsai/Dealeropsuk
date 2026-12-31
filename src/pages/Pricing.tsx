@@ -37,7 +37,7 @@ export default function Pricing() {
             A platform designed <em>around your dealership.</em>
           </>
         }
-        lead="Every dealership is different, so DealerOps is configured around what you need rather than sold as a one-size-fits-all bundle. We’ll recommend a package and give you a clear quotation once we understand your requirements."
+        lead="Every dealership is different, so DealerSuite is configured around what you need rather than sold as a one-size-fits-all bundle. We’ll recommend a package and give you a clear quotation once we understand your requirements."
         actions={
           <>
             <Link to="/contact?enquiry=general" className="btn btn--primary">
@@ -149,7 +149,7 @@ export default function Pricing() {
             <div>
               <strong>Subject to final commercial configuration</strong>
               <p>
-                DealerOps pricing has not been finalised. Package names, contents and the comparison above are illustrative and may change. Your quotation
+                DealerSuite pricing has not been finalised. Package names, contents and the comparison above are illustrative and may change. Your quotation
                 will confirm exactly what is included before you commit to anything.
               </p>
             </div>

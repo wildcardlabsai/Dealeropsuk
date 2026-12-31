@@ -2,7 +2,7 @@
  * Integration directory — edit here to update the website.
  *
  * STATUS RULES
- *  available       – working today for DealerOps customers (verify before setting)
+ *  available       – working today for DealerSuite customers (verify before setting)
  *  in-development  – actively being built
  *  planned         – on the roadmap, not yet started
  *  enquire         – status not confirmed; discussed case by case
@@ -27,7 +27,7 @@ export const statusLabels: Record<IntegrationStatus, string> = {
 }
 
 export const statusDescriptions: Record<IntegrationStatus, string> = {
-  available: 'Working today for DealerOps customers.',
+  available: 'Working today for DealerSuite customers.',
   'in-development': 'Currently being built.',
   planned: 'On our roadmap but not yet in development.',
   enquire: 'Not yet confirmed — ask us about your requirements.',
@@ -73,9 +73,9 @@ export const integrations: Integration[] = [
   { name: 'Vehicle data lookups', category: 'business', text: 'Retrieving vehicle details from a registration.', status: 'enquire' },
 
   // Website connections
-  { name: 'DealerOps stock feed', category: 'website', text: 'Your DealerOps website is designed to display stock from your vehicle records.', status: 'enquire' },
-  { name: 'Custom domains', category: 'website', text: 'Running your DealerOps website on your own dealership domain name.', status: 'enquire' },
-  { name: 'Website enquiry forms', category: 'website', text: 'Website enquiries designed to be routed into the DealerOps CRM.', status: 'enquire' },
+  { name: 'DealerSuite stock feed', category: 'website', text: 'Your DealerSuite website is designed to display stock from your vehicle records.', status: 'enquire' },
+  { name: 'Custom domains', category: 'website', text: 'Running your DealerSuite website on your own dealership domain name.', status: 'enquire' },
+  { name: 'Website enquiry forms', category: 'website', text: 'Website enquiries designed to be routed into the DealerSuite CRM.', status: 'enquire' },
   { name: 'Website analytics', category: 'website', text: 'Connecting analytics tools such as Google Analytics.', status: 'enquire' },
 ]
 

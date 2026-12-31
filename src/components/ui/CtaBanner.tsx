@@ -11,7 +11,7 @@ type Props = {
 
 /** Bright blue conversion banner used at the foot of every page. */
 export default function CtaBanner({
-  title = 'Ready to see DealerOps in action?',
+  title = 'Ready to see DealerSuite in action?',
   text = 'Book a no-obligation demo and discover how the platform can work for your dealership.',
   action = { label: 'Book a Demo', to: '/book-a-demo' },
   secondary,

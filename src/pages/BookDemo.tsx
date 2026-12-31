@@ -12,7 +12,7 @@ import './FormPage.css'
 
 const assurances = [
   { icon: Check, title: 'No obligation.', text: 'A demonstration does not commit you to anything.' },
-  { icon: Users, title: 'Tailored to you.', text: 'We focus on the parts of DealerOps you tell us matter.' },
+  { icon: Users, title: 'Tailored to you.', text: 'We focus on the parts of DealerSuite you tell us matter.' },
   { icon: Calendar, title: 'At a time that suits you.', text: 'We arrange the demo around your dealership.' },
   { icon: Shield, title: 'Your details stay with us.', text: 'Used only to arrange and follow up your demo.' },
 ]
@@ -20,8 +20,8 @@ const assurances = [
 const nextSteps = [
   { title: 'We review your request', text: 'We look at your dealership, stock size and the modules you’re interested in.' },
   { title: 'We get in touch', text: 'We contact you to arrange a convenient time and understand what you’d like to see.' },
-  { title: 'Your demonstration', text: 'A walkthrough of DealerOps focused on your dealership, with time for questions.' },
-  { title: 'No obligation', text: 'Afterwards you decide whether DealerOps is right for you. There’s no pressure to commit.' },
+  { title: 'Your demonstration', text: 'A walkthrough of DealerSuite focused on your dealership, with time for questions.' },
+  { title: 'No obligation', text: 'Afterwards you decide whether DealerSuite is right for you. There’s no pressure to commit.' },
 ]
 
 const empty = { name: '', dealership: '', email: '', phone: '', website: '', stock: '', software: '', info: '' }
@@ -84,7 +84,7 @@ export default function BookDemo() {
         eyebrow="Book a demonstration"
         title={
           <>
-            See what DealerOps could do <em>for your dealership.</em>
+            See what DealerSuite could do <em>for your dealership.</em>
           </>
         }
         lead="Arrange a personalised demonstration and explore how a connected platform could support your dealership."
@@ -185,7 +185,7 @@ export default function BookDemo() {
               <h2>In your demo</h2>
               <ul className="ticks">
                 <li>
-                  <Check /> How a vehicle moves through DealerOps
+                  <Check /> How a vehicle moves through DealerSuite
                 </li>
                 <li>
                   <Check /> Bespoke website examples and options

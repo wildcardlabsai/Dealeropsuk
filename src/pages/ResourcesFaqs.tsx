@@ -16,7 +16,7 @@ export default function ResourcesFaqs() {
         eyebrow="Frequently asked questions"
         title={
           <>
-            DealerOps <em>FAQs.</em>
+            DealerSuite <em>FAQs.</em>
           </>
         }
         lead="Honest answers about the platform, bespoke websites, integrations and getting started. Can’t find what you need? Get in touch and we’ll help."
@@ -28,7 +28,7 @@ export default function ResourcesFaqs() {
       />
       <section className="section" aria-labelledby="faq-platform">
         <div className="wrap split split--top faq-wrap">
-          <SectionHead id="faq-platform" eyebrow="The platform" title="About DealerOps" />
+          <SectionHead id="faq-platform" eyebrow="The platform" title="About DealerSuite" />
           <FaqList items={faqs} />
         </div>
       </section>
