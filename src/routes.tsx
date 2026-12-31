@@ -4,6 +4,7 @@ import Platform from './pages/Platform'
 import Features from './pages/Features'
 import FeaturePage from './pages/FeaturePage'
 import Websites from './pages/Websites'
+import WebsiteExample from './pages/WebsiteExample'
 import IntegrationsPage from './pages/IntegrationsPage'
 import Pricing from './pages/Pricing'
 import Resources from './pages/Resources'
@@ -16,6 +17,7 @@ import NotFound from './pages/NotFound'
 import { features } from './content/features'
 import { articles } from './content/articles'
 import { faqs, websiteFaqs } from './content/faqs'
+import { siteExamples } from './content/siteExamples'
 import { siteName, siteUrl } from './config/site'
 
 export type RouteDef = {
@@ -97,6 +99,18 @@ export const routes: RouteDef[] = [
     jsonLd: [faqLd(websiteFaqs)],
     sitemap: { priority: 0.9 },
   },
+  ...siteExamples.map<RouteDef>((s) => ({
+    path: `/websites/examples/${s.key}`,
+    title: `${s.name} – Example Dealership Website Design`,
+    description: `A fictional example of a DealerOps bespoke website: ${s.style.toLowerCase()}. ${s.text}`,
+    render: () => <WebsiteExample site={s.key} />,
+    image: s.key === 'traditional' ? undefined : `/images/site-${s.key}.webp`,
+    crumbs: [
+      { name: 'Websites', path: '/websites' },
+      { name: s.name, path: `/websites/examples/${s.key}` },
+    ],
+    sitemap: { priority: 0.6 },
+  })),
   {
     path: '/integrations',
     title: 'Integrations Directory',

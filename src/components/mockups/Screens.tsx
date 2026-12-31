@@ -41,9 +41,10 @@ export function ScreenFrame({
   )
 }
 
-function App({ active, label, children }: { active: string; label: string; children: ReactNode }) {
+function App({ active, label, children, interactive = false }: { active: string; label: string; children: ReactNode; interactive?: boolean }) {
+  // Interactive screens contain real controls, so they are a labelled group rather than an image.
   return (
-    <div className="dd" role="img" aria-label={label}>
+    <div className="dd" role={interactive ? 'group' : 'img'} aria-label={label}>
       <DashSidebar active={active} />
       <div className="dd-main scr">{children}</div>
     </div>
@@ -326,7 +327,7 @@ export function FinanceScreen({ interactive = false }: { interactive?: boolean }
   const credit = price - deposit
   const total = pay * term + deposit
   return (
-    <App active="Finance" label="Illustrative finance calculation for a vehicle priced at £18,995, showing deposit, term, example APR and an illustrative monthly payment">
+    <App active="Finance" interactive={interactive} label="Illustrative finance calculation for a vehicle priced at £18,995, showing deposit, term, example APR and an illustrative monthly payment">
       <Head title="Finance illustration" sub="BMW 3 Series 320i M Sport · £18,995">
         <Tag tone="amber">Illustration only</Tag>
       </Head>

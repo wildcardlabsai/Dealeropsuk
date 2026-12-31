@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { SiteShowcase } from './DealerSites'
 import { siteExamples } from '../../content/siteExamples'
+import { Link } from '../../router/router'
+import { ArrowRight } from '../Icons'
 import './SiteGallery.css'
 
 /** Tabbed gallery of the three fictional example dealership websites. */
@@ -31,6 +33,9 @@ export default function SiteGallery({ tone = 'light' }: { tone?: 'light' | 'dark
         <p className="sgal__caption">
           <b>{ex.name}</b> — {ex.text} <span className="sgal__fict">Fictional dealership shown for demonstration.</span>
         </p>
+        <Link to={`/websites/examples/${ex.key}`} className={`arrow-link${tone === 'dark' ? ' arrow-link--light' : ''} sgal__open`}>
+          Open the full {ex.name} preview <ArrowRight />
+        </Link>
       </div>
     </div>
   )

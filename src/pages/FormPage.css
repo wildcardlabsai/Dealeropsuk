@@ -123,3 +123,49 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Book a Demo reassurance strip */
+.fp-assure {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.fp-assure ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin: 0 auto;
+  padding-top: 1.3rem;
+  padding-bottom: 1.3rem;
+  list-style: none;
+}
+.fp-assure li {
+  display: flex;
+  gap: 0.65rem;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.fp-assure li b {
+  color: var(--text);
+}
+.fp-assure svg {
+  flex: none;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.05rem;
+  color: var(--blue);
+}
+@media (max-width: 1023px) {
+  .fp-assure ul {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 559px) {
+  .fp-assure ul {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+}
+.fp-card > .fnotice {
+  margin: 1.2rem 0 1.6rem;
+}

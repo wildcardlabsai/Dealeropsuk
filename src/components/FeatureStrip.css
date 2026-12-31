@@ -31,7 +31,7 @@
   color: var(--charcoal);
   stroke-width: 1.5;
 }
-.fstrip__item h3 {
+.fstrip__item .fstrip__title {
   margin-top: calc(6 * var(--u));
   font-size: calc(15.5 * var(--u));
   font-weight: 650;
@@ -79,7 +79,7 @@
     width: 36px;
     height: 36px;
   }
-  .fstrip__item h3 {
+  .fstrip__item .fstrip__title {
     font-size: 17px;
   }
   .fstrip__item p {
@@ -108,14 +108,14 @@
   .fstrip__icon {
     grid-row: span 2;
   }
-  .fstrip__item h3 {
+  .fstrip__item .fstrip__title {
     margin-top: 2px;
   }
 }
-.fstrip__item h3 a:hover {
+.fstrip__item .fstrip__title a:hover {
   color: var(--blue-600);
 }
-.fstrip__item h3 a::after {
+.fstrip__item .fstrip__title a::after {
   content: '';
   position: absolute;
   inset: 0;

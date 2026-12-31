@@ -35,9 +35,9 @@ const process = [
 ]
 
 const connected = [
-  { icon: Car, title: 'Stock appears automatically', text: 'Vehicles you mark as on sale in DealerOps are designed to appear on your website with their photos, specification and price.' },
-  { icon: Layers, title: 'Changes made once', text: 'Update a price or mark a vehicle as sold in the DMS and the website reflects it, with no separate website admin.' },
-  { icon: Message, title: 'Enquiries flow into the CRM', text: 'Website enquiries arrive in DealerOps linked to the vehicle, ready to be followed up.' },
+  { icon: Car, title: 'Stock from your records', text: 'Vehicles you mark as on sale in DealerOps are designed to appear on your website with their photos, specification and price.' },
+  { icon: Layers, title: 'Changes made once', text: 'Updating a price or marking a vehicle as sold in the DMS is designed to update the website too, with no separate website admin.' },
+  { icon: Message, title: 'Enquiries flow into the CRM', text: 'Website enquiries are designed to arrive in DealerOps linked to the vehicle, ready to be followed up.' },
   { icon: Pound, title: 'Finance where configured', text: 'Show the finance information and supported calculators you choose to use on vehicle pages.' },
 ]
 

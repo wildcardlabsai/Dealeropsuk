@@ -14,7 +14,7 @@
   --navy-600: #0d2236;
   --charcoal: #101a26;
   --blue: #079ceb;
-  --blue-600: #0588d0;
+  --blue-600: #0272b0; /* blue for text on light backgrounds (WCAG AA) */
   --blue-light: #dff2ff;
   --pale: #eef3f8;
   --pale-2: #f4f7fa;
@@ -447,7 +447,7 @@ ul {
   gap: 0.4rem;
   margin-top: 0.75rem;
   font-size: 0.7rem;
-  color: #6b7886;
+  color: #5a6674;
 }
 .illus-note::before {
   content: '';
@@ -641,4 +641,13 @@ main:focus {
     position: sticky;
     top: 6rem;
   }
+}
+
+/* Anti-spam honeypot field */
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }

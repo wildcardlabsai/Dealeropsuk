@@ -1,8 +1,7 @@
 import PageHero from '../components/ui/PageHero'
 import SectionHead from '../components/ui/SectionHead'
 import CtaBanner from '../components/ui/CtaBanner'
-import PlatformPreview from '../components/home/PlatformPreview'
-import { ScreenFrame } from '../components/mockups/Screens'
+import { AppScreen, ScreenFrame } from '../components/mockups/Screens'
 import DealerDashboard from '../components/DealerDashboard'
 import { Link } from '../router/router'
 import { features } from '../content/features'
@@ -18,6 +17,21 @@ const journey = [
   { title: 'Sell', text: 'Manage test drives, deals, finance and paperwork.', to: '/features/crm-sales' },
   { title: 'Protect', text: 'Issue warranty documentation from the sale.', to: '/features/warranty-manager' },
   { title: 'Review', text: 'See profit, stock age and performance.', to: '/features/reporting' },
+]
+
+const closer = [
+  {
+    slug: 'stock-management',
+    name: 'Stock Management',
+    screen: 'stock' as const,
+    text: 'One record per vehicle, with its specification, photographs, costs, price and history in a single view.',
+  },
+  {
+    slug: 'crm-sales',
+    name: 'CRM & Sales',
+    screen: 'crm' as const,
+    text: 'Enquiries linked to customers and vehicles, with next steps so nothing is left waiting for a reply.',
+  },
 ]
 
 const benefits = [
@@ -138,7 +152,31 @@ export default function Platform() {
         </div>
       </section>
 
-      <PlatformPreview />
+      <section className="section section--navy-glow" aria-labelledby="pl-closer">
+        <div className="wrap">
+          <SectionHead
+            id="pl-closer"
+            tone="light"
+            eyebrow="A closer look"
+            title="Beyond the dashboard."
+            lead="The dashboard is the starting point. Day-to-day work happens in each module’s own workspace — here are two of them."
+          />
+          <div className="pl-closer">
+            {closer.map((c) => (
+              <article key={c.slug}>
+                <ScreenFrame title={`DealerOps — ${c.name}`}>
+                  <AppScreen screen={c.screen} />
+                </ScreenFrame>
+                <h3>{c.name}</h3>
+                <p>{c.text}</p>
+                <Link to={`/features/${c.slug}`} className="arrow-link arrow-link--light">
+                  Explore {c.name} <ArrowRight />
+                </Link>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section className="section" aria-labelledby="pl-benefits">
         <div className="wrap split split--top">

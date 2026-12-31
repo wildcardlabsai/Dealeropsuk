@@ -18,14 +18,14 @@ export default function Testimonial() {
         <div className="testi__body">
           <LogoMark className="testi__mark" />
           <h2 id="statement-title" className="testi__statement">
-            One platform. Every part of your dealership.
+            Built for independent dealers.
           </h2>
           <p className="testi__text">
-            Add a vehicle once and follow it through the business — from preparation and advertising to enquiries, sale
-            and warranty.
+            Not a franchise-group system cut down to size. DealerOps is designed around small teams, varied stock and
+            owners who wear several hats.
           </p>
-          <Link to="/platform" className="testi__link">
-            How the platform connects <ArrowRight />
+          <Link to="/about" className="testi__link">
+            About DealerOps <ArrowRight />
           </Link>
         </div>
       </div>

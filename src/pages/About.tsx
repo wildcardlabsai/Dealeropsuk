@@ -36,7 +36,7 @@ export default function About() {
         lead="DealerOps is a UK automotive technology platform for independent used car dealerships. We build the software; dealers run the business."
         actions={
           <Link to="/book-a-demo" className="btn btn--primary">
-            Arrange a Demonstration <ArrowRight />
+            Book a Demo <ArrowRight />
           </Link>
         }
       />

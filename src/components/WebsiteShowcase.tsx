@@ -20,6 +20,7 @@ export default function WebsiteShowcase() {
           <Link to="/websites#examples" className="arrow-link">
             View Website Examples <ArrowRight />
           </Link>
+          <p className="webs__note">Oakwood Motors is a fictional dealership shown for illustration.</p>
         </div>
 
         <div className="webs__devices">

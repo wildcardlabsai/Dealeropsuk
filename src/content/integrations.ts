@@ -7,6 +7,10 @@
  *  planned         – on the roadmap, not yet started
  *  enquire         – status not confirmed; discussed case by case
  *
+ * Every entry is currently 'enquire' because no integration has yet been
+ * confirmed as live. Change a status here and it updates everywhere: the
+ * integrations directory, the homepage strip and the StockSync page.
+ *
  * Third-party names are shown as plain text, not official logos. Nothing here
  * implies a commercial partnership, API approval or endorsement. Only change a
  * status once it has been confirmed.
@@ -69,11 +73,13 @@ export const integrations: Integration[] = [
   { name: 'Vehicle data lookups', category: 'business', text: 'Retrieving vehicle details from a registration.', status: 'enquire' },
 
   // Website connections
-  { name: 'DealerOps stock feed', category: 'website', text: 'Your DealerOps website displays stock from your vehicle records.', status: 'available' },
-  { name: 'Custom domains', category: 'website', text: 'Use your own dealership domain name for your website.', status: 'available' },
-  { name: 'Website enquiry forms', category: 'website', text: 'Website enquiries routed into the DealerOps CRM.', status: 'available' },
+  { name: 'DealerOps stock feed', category: 'website', text: 'Your DealerOps website is designed to display stock from your vehicle records.', status: 'enquire' },
+  { name: 'Custom domains', category: 'website', text: 'Running your DealerOps website on your own dealership domain name.', status: 'enquire' },
+  { name: 'Website enquiry forms', category: 'website', text: 'Website enquiries designed to be routed into the DealerOps CRM.', status: 'enquire' },
   { name: 'Website analytics', category: 'website', text: 'Connecting analytics tools such as Google Analytics.', status: 'enquire' },
 ]
 
-/** Names shown in the homepage strip. */
+/** Names shown in the homepage strip (must match `name` above). */
 export const featuredIntegrations = ['Auto Trader', 'Motorway', 'Evolution Funding', 'iVendi']
+
+export const integrationByName = (name: string) => integrations.find((i) => i.name === name)

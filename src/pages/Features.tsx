@@ -4,7 +4,8 @@ import { AppScreen, ScreenFrame } from '../components/mockups/Screens'
 import { Link } from '../router/router'
 import { features } from '../content/features'
 import { featureIcons } from '../components/featureIcon'
-import { ArrowRight, Check } from '../components/Icons'
+import { ArrowRight, Check, Info } from '../components/Icons'
+import { productStatusNote } from '../config/site'
 import './pages.css'
 
 export default function Features() {
@@ -36,6 +37,9 @@ export default function Features() {
 
       <section className="section" aria-label="DealerOps modules">
         <div className="wrap">
+          <p className="status-note status-note--top">
+            <Info aria-hidden="true" /> {productStatusNote}
+          </p>
           {features.map((f, i) => {
             const Icon = featureIcons[f.icon]
                     return (

@@ -15,11 +15,11 @@ export const faqs: Faq[] = [
   },
   {
     q: 'Can I use my own domain?',
-    a: 'Yes. Your DealerOps website can use your own dealership domain name. If you do not have one yet, we can talk you through the options.',
+    a: 'DealerOps websites are designed to run on your own dealership domain name. We will confirm the setup for your website when we plan it with you, and if you do not have a domain yet we can talk you through the options.',
   },
   {
     q: 'Can I import my existing vehicle stock?',
-    a: 'Bringing your existing stock into DealerOps is part of getting set up. How it is done depends on where your data is held today, so we will look at your current system or spreadsheets with you during onboarding.',
+    a: 'We aim to help you bring your existing stock into DealerOps as part of getting set up. What is possible depends on where your data is held today, so we will look at your current system or spreadsheets with you and confirm the approach before you commit.',
   },
   {
     q: 'Can I connect advertising platforms?',
@@ -27,7 +27,7 @@ export const faqs: Faq[] = [
   },
   {
     q: 'Can I keep my existing website?',
-    a: 'Yes, you can use DealerOps for stock, customers and sales while keeping your current website. Whether your existing website can display stock from DealerOps depends on how it is built — tell us about it and we will advise.',
+    a: 'DealerOps is designed so that you can use it for stock, customers and sales without changing your website. Whether your existing website could display stock from DealerOps depends on how it is built — tell us about it and we will advise.',
   },
   {
     q: 'Does DealerOps include finance functionality?',
@@ -35,15 +35,15 @@ export const faqs: Faq[] = [
   },
   {
     q: 'Can I manage my own warranties?',
-    a: 'Yes. Warranty Manager lets you configure your own warranty packages, issue branded certificates, track expiry and record claims. It can also keep records of warranties provided by third parties. Voluntary warranties do not replace a customer’s statutory rights.',
+    a: 'Warranty Manager is designed to let you configure your own warranty packages, issue branded certificates, track expiry and record claims, as well as keep records of warranties provided by third parties. We will show you what is available today during your demonstration. Voluntary warranties do not replace a customer’s statutory rights.',
   },
   {
     q: 'Can multiple staff use the platform?',
-    a: 'DealerOps is built for dealership teams, so several members of staff can work in the platform. We will discuss the users and access your dealership needs when configuring your account.',
+    a: 'DealerOps is designed for dealership teams rather than a single user. The number of users and the access options available depend on your configuration, so we will confirm what your dealership needs before you sign up.',
   },
   {
     q: 'Is DealerOps suitable for multiple dealership locations?',
-    a: 'If you operate from more than one site, let us know. Multi-location requirements are considered as part of your configuration and pricing, and we will be clear about what is supported.',
+    a: 'If you operate from more than one site, let us know. Multi-location support has not yet been confirmed for every scenario, so we will discuss your requirements and be clear about what is and is not supported.',
   },
   {
     q: 'How do I arrange a demonstration?',
@@ -58,11 +58,11 @@ export const websiteFaqs: Faq[] = [
   },
   {
     q: 'Will my website show my stock automatically?',
-    a: 'Your DealerOps website is designed to display vehicles from your DealerOps stock records, so when you add, update or sell a vehicle, the website reflects it without separate uploading.',
+    a: 'Your DealerOps website is designed to display vehicles from your DealerOps stock records, so that adding, updating or selling a vehicle is reflected on the website without separate uploading.',
   },
   {
     q: 'Can I use my own domain name?',
-    a: 'Yes. Your website can run on your own dealership domain.',
+    a: 'Your website is designed to run on your own dealership domain. We will confirm the details when we plan your website.',
   },
   {
     q: 'Will my website rank on Google?',

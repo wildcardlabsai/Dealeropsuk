@@ -41,6 +41,7 @@ export default function Hero() {
           <LaptopMockup variant="angled">
             <DealerDashboard />
           </LaptopMockup>
+          <p className="hero__illus">Illustrative interface with demonstration data</p>
         </div>
       </div>
     </section>

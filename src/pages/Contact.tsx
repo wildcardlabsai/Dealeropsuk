@@ -1,7 +1,8 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useState, type FormEvent, useRef } from 'react'
 import PageHero from '../components/ui/PageHero'
 import { Field } from '../components/ui/form'
 import { isEmail, isPhone, submitForm, type SubmitResult } from '../components/ui/formUtils'
+import { Honeypot, NotConnectedNotice } from '../components/ui/FormDelivery'
 import SubmitOutcome from '../components/ui/SubmitOutcome'
 import { Link } from '../router/router'
 import { contact, forms } from '../config/site'
@@ -39,6 +40,7 @@ export default function Contact() {
   const [errors, setErrors] = useState<Partial<Record<keyof Values, string>>>({})
   const [busy, setBusy] = useState(false)
   const [result, setResult] = useState<SubmitResult | null>(null)
+  const honeypot = useRef('')
 
   // Pre-select the enquiry type from ?enquiry= after hydration (the prerendered HTML has no query string).
   useEffect(() => {
@@ -63,7 +65,7 @@ export default function Contact() {
       return
     }
     setBusy(true)
-    const r = await submitForm(forms.contactEndpoint, { form: 'contact', ...values })
+    const r = await submitForm(forms.contactEndpoint, { ...{ form: 'contact', ...values }, _honeypot: honeypot.current })
     setBusy(false)
     setResult(r)
     if (r === 'sent') setValues(empty)
@@ -88,6 +90,7 @@ export default function Contact() {
           <div className="fp-card">
             <h2 className="fp-card__title">Send us a message</h2>
             <p className="fp-card__intro">Fields marked * are required.</p>
+            <NotConnectedNotice endpoint={forms.contactEndpoint} />
             <form noValidate onSubmit={submit} aria-describedby="contact-privacy">
               <div className="form-grid">
                 <Field name="name" label="Your name" value={values.name} onChange={change} error={errors.name} required autoComplete="name" />
@@ -106,6 +109,7 @@ export default function Contact() {
                 <Field name="stock" label="Approximate vehicle stock" value={values.stock} onChange={change} options={stockSizes} />
                 <Field name="message" label="Message" value={values.message} onChange={change} error={errors.message} required multiline wide />
               </div>
+              <Honeypot onChange={(val) => (honeypot.current = val)} />
               <div className="form-actions">
                 <button type="submit" className="btn btn--primary" disabled={busy}>
                   {busy ? 'Sending…' : 'Send Message'} {!busy && <ArrowRight />}

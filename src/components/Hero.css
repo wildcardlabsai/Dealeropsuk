@@ -168,3 +168,19 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+.hero__illus {
+  position: absolute;
+  right: calc(60 * var(--u));
+  bottom: calc(-22 * var(--u));
+  margin: 0;
+  font-size: calc(7.5 * var(--u));
+  color: #7f93a7;
+}
+@media (max-width: 1023px) {
+  .hero__illus {
+    position: static;
+    margin-top: 10px;
+    font-size: 12px;
+    text-align: center;
+  }
+}

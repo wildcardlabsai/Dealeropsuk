@@ -1,67 +1,72 @@
 import { useRef, useState, type KeyboardEvent } from 'react'
 import SectionHead from '../ui/SectionHead'
-import { AppScreen, ScreenFrame } from '../mockups/Screens'
+import { AppScreen, FinanceScreen, ScreenFrame } from '../mockups/Screens'
 import { Link } from '../../router/router'
 import { ArrowRight } from '../Icons'
-import type { ScreenKey } from '../../content/features'
+import { features } from '../../content/features'
+import { featureIcons } from '../featureIcon'
 import './PlatformPreview.css'
 
-const tabs: { key: ScreenKey; label: string; text: string; to: string }[] = [
-  { key: 'dashboard', label: 'Dashboard', text: 'Stock, enquiries, sales and profit at a glance.', to: '/platform' },
-  { key: 'stock', label: 'Vehicle stock', text: 'Specifications, photos, costs and pricing in one record.', to: '/features/stock-management' },
-  { key: 'crm', label: 'Customer enquiries', text: 'Every enquiry linked to a customer and a vehicle.', to: '/features/crm-sales' },
-  { key: 'sales', label: 'Sales management', text: 'Live deals from first enquiry to completed sale.', to: '/features/crm-sales' },
-  { key: 'warranty', label: 'Warranty Manager', text: 'Issue, track and manage dealer warranties.', to: '/features/warranty-manager' },
-]
-
-export default function PlatformPreview() {
+/**
+ * Module-by-module look at the software. Each tab shows that module's own
+ * (illustrative) interface and links to its feature page. The dashboard is not
+ * repeated here because it already appears in the page hero.
+ */
+export default function PlatformPreview({
+  title = 'Explore the modules.',
+  lead = 'Each part of DealerOps has its own workspace, built on the same records. Choose a module to see an example of its interface.',
+}: {
+  title?: string
+  lead?: string
+}) {
   const [active, setActive] = useState(0)
   const refs = useRef<(HTMLButtonElement | null)[]>([])
   const onKey = (e: KeyboardEvent) => {
     const d = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0
     if (!d) return
     e.preventDefault()
-    const next = (active + d + tabs.length) % tabs.length
+    const next = (active + d + features.length) % features.length
     setActive(next)
     refs.current[next]?.focus()
   }
-  const tab = tabs[active]
+  const f = features[active]
   return (
     <section className="section section--navy-glow pprev" aria-labelledby="pprev-title">
       <div className="wrap">
-        <SectionHead
-          id="pprev-title"
-          tone="light"
-          eyebrow="Platform preview"
-          title="One product, designed to work together."
-          lead="Every part of DealerOps shares the same records and the same design, so moving from a vehicle to an enquiry to a sale feels like one system — because it is."
-        />
+        <SectionHead id="pprev-title" tone="light" eyebrow="Inside the software" title={title} lead={lead} />
         <div className="pprev__body">
-          <div className="pprev__tabs" role="tablist" aria-label="DealerOps screens" aria-orientation="vertical" onKeyDown={onKey}>
-            {tabs.map((t, i) => (
-              <button
-                key={t.key}
-                ref={(el) => {
-                  refs.current[i] = el
-                }}
-                role="tab"
-                id={`pprev-tab-${t.key}`}
-                aria-selected={i === active}
-                aria-controls="pprev-panel"
-                tabIndex={i === active ? 0 : -1}
-                className={`pprev__tab${i === active ? ' is-active' : ''}`}
-                onClick={() => setActive(i)}
-              >
-                <b>{t.label}</b>
-                <small>{t.text}</small>
-              </button>
-            ))}
-            <Link to={tab.to} className="arrow-link arrow-link--light pprev__more">
-              Explore {tab.label.toLowerCase()} <ArrowRight />
-            </Link>
+          <div className="pprev__tabs" role="tablist" aria-label="DealerOps modules" aria-orientation="vertical" onKeyDown={onKey}>
+            {features.map((t, i) => {
+              const Icon = featureIcons[t.icon]
+              return (
+                <button
+                  key={t.slug}
+                  ref={(el) => {
+                    refs.current[i] = el
+                  }}
+                  role="tab"
+                  id={`pprev-tab-${t.slug}`}
+                  aria-selected={i === active}
+                  aria-controls="pprev-panel"
+                  tabIndex={i === active ? 0 : -1}
+                  className={`pprev__tab${i === active ? ' is-active' : ''}`}
+                  onClick={() => setActive(i)}
+                >
+                  <b>
+                    <Icon aria-hidden="true" /> {t.name}
+                  </b>
+                  <small>{t.short}</small>
+                </button>
+              )
+            })}
           </div>
-          <div id="pprev-panel" role="tabpanel" aria-labelledby={`pprev-tab-${tab.key}`} className="pprev__panel">
-            <ScreenFrame key={tab.key}><AppScreen screen={tab.key} /></ScreenFrame>
+          <div id="pprev-panel" role="tabpanel" aria-labelledby={`pprev-tab-${f.slug}`} className="pprev__panel">
+            <ScreenFrame key={f.slug} title={`DealerOps — ${f.name}`}>
+              {f.slug === 'finance' ? <FinanceScreen /> : <AppScreen screen={f.screen} />}
+            </ScreenFrame>
+            <Link to={`/features/${f.slug}`} className="arrow-link arrow-link--light pprev__more">
+              Explore {f.name} <ArrowRight />
+            </Link>
           </div>
         </div>
       </div>

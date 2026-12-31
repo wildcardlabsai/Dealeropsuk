@@ -1,0 +1,140 @@
+.wex-fict {
+  background: #fff8e6;
+  border-bottom: 1px solid #f1dfae;
+  color: #5c4a14;
+}
+.wex-fict .wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+.wex-fict svg {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.15rem;
+}
+.wex-fict p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+.wex-label {
+  margin: 0 0 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.wex-preview .bframe {
+  box-shadow: 0 30px 70px -30px rgba(6, 21, 34, 0.45);
+}
+.wex-detail {
+  display: grid;
+  grid-template-columns: 17rem 1fr;
+  gap: 4.5rem;
+  align-items: start;
+}
+.wex-phone {
+  position: relative;
+  width: 100%;
+  padding: 0.55rem;
+  max-width: 17rem;
+}
+.wex-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  margin: 2rem 0;
+  background: var(--line, #dfe6ee);
+  border: 1px solid var(--line, #dfe6ee);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.wex-specs div {
+  padding: 1rem 1.2rem;
+  background: #fff;
+}
+.wex-specs dt {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue-600);
+}
+.wex-specs dd {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+.wex-h3 {
+  margin: 0 0 0.8rem;
+  font-size: 1.05rem;
+}
+.wex-connected {
+  margin: 1.6rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.wex-connected a {
+  font-weight: 600;
+  color: var(--blue-600);
+}
+.wex-others {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  margin-top: 2.4rem;
+}
+.wex-other {
+  display: block;
+  color: inherit;
+}
+.wex-other .bframe {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.wex-other:hover .bframe {
+  transform: translateY(-3px);
+  box-shadow: 0 24px 50px -24px rgba(6, 21, 34, 0.5);
+}
+.wex-other__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 1rem;
+}
+.wex-other__text b {
+  font-size: 1.1rem;
+}
+.wex-other__text small {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.wex-other__text .arrow-link {
+  align-self: flex-start;
+  margin-top: 0.4rem;
+}
+@media (max-width: 1023px) {
+  .wex-detail {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .wex-phone-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .wex-others {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 559px) {
+  .wex-specs {
+    grid-template-columns: 1fr;
+  }
+}

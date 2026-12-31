@@ -45,7 +45,7 @@
   align-items: center;
   margin: 0;
   font-size: 0.78rem;
-  color: #6b7785;
+  color: #5a6674;
 }
 .res-meta span {
   font-weight: 700;
@@ -147,4 +147,7 @@
   .res-lead h3 {
     font-size: 1.55rem;
   }
+}
+.res-card--faq .res-meta {
+  color: #9fb2c6;
 }

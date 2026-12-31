@@ -1,13 +1,21 @@
-import { useState, type FormEvent } from 'react'
+import { useState, type FormEvent, useRef } from 'react'
 import PageHero from '../components/ui/PageHero'
 import { CheckboxGroup, Field } from '../components/ui/form'
 import { isEmail, isPhone, isUrl, submitForm, type SubmitResult } from '../components/ui/formUtils'
+import { Honeypot, NotConnectedNotice } from '../components/ui/FormDelivery'
 import SubmitOutcome from '../components/ui/SubmitOutcome'
 import { demoModules as modules, stockSizes } from '../content/forms'
 import { forms } from '../config/site'
-import { ArrowRight, Check } from '../components/Icons'
+import { ArrowRight, Calendar, Check, Shield, Users } from '../components/Icons'
 import './pages.css'
 import './FormPage.css'
+
+const assurances = [
+  { icon: Check, title: 'No obligation.', text: 'A demonstration does not commit you to anything.' },
+  { icon: Users, title: 'Tailored to you.', text: 'We focus on the parts of DealerOps you tell us matter.' },
+  { icon: Calendar, title: 'At a time that suits you.', text: 'We arrange the demo around your dealership.' },
+  { icon: Shield, title: 'Your details stay with us.', text: 'Used only to arrange and follow up your demo.' },
+]
 
 const nextSteps = [
   { title: 'We review your request', text: 'We look at your dealership, stock size and the modules you’re interested in.' },
@@ -26,6 +34,7 @@ export default function BookDemo() {
   const [errors, setErrors] = useState<Errors>({})
   const [busy, setBusy] = useState(false)
   const [result, setResult] = useState<SubmitResult | null>(null)
+  const honeypot = useRef('')
 
   const change = (name: string, value: string) => {
     setValues((v) => ({ ...v, [name]: value }))
@@ -58,7 +67,7 @@ export default function BookDemo() {
       return
     }
     setBusy(true)
-    const r = await submitForm(forms.demoEndpoint, { form: 'demo', ...v, modules: chosen })
+    const r = await submitForm(forms.demoEndpoint, { ...{ form: 'demo', ...v, modules: chosen }, _honeypot: honeypot.current })
     setBusy(false)
     setResult(r)
     if (r === 'sent') {
@@ -81,11 +90,25 @@ export default function BookDemo() {
         lead="Arrange a personalised demonstration and explore how a connected platform could support your dealership."
       />
 
+      <div className="fp-assure">
+        <ul className="wrap">
+          {assurances.map((a) => (
+            <li key={a.title}>
+              <a.icon aria-hidden="true" />
+              <span>
+                <b>{a.title}</b> {a.text}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
       <section className="section section--pale fp-section">
         <div className="wrap fp-layout">
           <div className="fp-card">
             <h2 className="fp-card__title">Request your demo</h2>
-            <p className="fp-card__intro">It takes around two minutes. Fields marked * are required.</p>
+            <p className="fp-card__intro">Fields marked * are required.</p>
+            <NotConnectedNotice endpoint={forms.demoEndpoint} />
             <form noValidate onSubmit={submit}>
               <div className="form-grid">
                 <Field name="name" label="Full name" value={values.name} onChange={change} error={errors.name} required autoComplete="name" />
@@ -130,6 +153,7 @@ export default function BookDemo() {
                   placeholder="Anything you’d particularly like to see or discuss"
                 />
               </div>
+              <Honeypot onChange={(val) => (honeypot.current = val)} />
               <div className="form-actions">
                 <button type="submit" className="btn btn--primary" disabled={busy}>
                   {busy ? 'Sending…' : 'Request My Demo'} {!busy && <ArrowRight />}

@@ -6,7 +6,8 @@ import { AppScreen, FinanceScreen, ScreenFrame } from '../components/mockups/Scr
 import WarrantyCertificate from '../components/mockups/WarrantyCertificate'
 import { Link } from '../router/router'
 import { features, type Feature } from '../content/features'
-import { integrations, statusLabels } from '../content/integrations'
+import { integrationByName, integrations, statusLabels } from '../content/integrations'
+import { productStatusNote } from '../config/site'
 import { featureIcons } from '../components/featureIcon'
 import { ArrowRight, Check, Globe, Info, Link2, Pound } from '../components/Icons'
 import './pages.css'
@@ -106,6 +107,7 @@ function Extra({ f }: { f: Feature }) {
     )
   if (f.slug === 'stocksync') {
     const ads = integrations.filter((i) => i.category === 'advertising')
+    const site = integrationByName('DealerOps stock feed')?.status ?? 'enquire'
     return (
       <section className="section section--pale" aria-labelledby="fx-title">
         <div className="wrap split split--top">
@@ -113,7 +115,7 @@ function Extra({ f }: { f: Feature }) {
             id="fx-title"
             eyebrow="Destinations"
             title="Honest about where StockSync can publish."
-            lead="Your DealerOps website displays stock from your vehicle records. Third-party marketplaces each need their own agreement and technical access, so we show the current status of each rather than implying a live connection."
+            lead="Your DealerOps website is designed to display stock from your vehicle records. Third-party marketplaces each need their own agreement and technical access, so we show the current status of each rather than implying a live connection."
           />
           <div>
             <table className="tbl fx-status">
@@ -127,7 +129,7 @@ function Extra({ f }: { f: Feature }) {
                 <tr>
                   <td>Your DealerOps website</td>
                   <td>
-                    <span className="pill pill--available">Available</span>
+                    <span className={`pill pill--${site}`}>{statusLabels[site]}</span>
                   </td>
                 </tr>
                 {ads.map((i) => (
@@ -205,6 +207,9 @@ export default function FeaturePage({ slug }: { slug: string }) {
               </li>
             ))}
           </ul>
+          <p className="status-note">
+            <Info aria-hidden="true" /> {productStatusNote}
+          </p>
         </div>
       </section>
 

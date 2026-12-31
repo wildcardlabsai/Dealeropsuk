@@ -35,6 +35,7 @@ the prerendered markup and handles navigation without reloading.
 | `/features` | Features overview |
 | `/features/stock-management`, `/stocksync`, `/crm-sales`, `/finance`, `/warranty-manager`, `/reporting` | Feature pages (one template, content in `src/content/features.ts`) |
 | `/websites` | Bespoke websites |
+| `/websites/examples/premium`, `/traditional`, `/performance` | Full previews of the three fictional example websites (content in `src/content/siteExamples.ts`) |
 | `/integrations` | Integration directory |
 | `/pricing` | Packages (no prices) |
 | `/resources`, `/resources/faqs`, `/resources/<article>` | Guides and FAQs |
@@ -74,25 +75,64 @@ with `--u`, so the rem-based inner pages scale in step. Below 1024px the layout 
 
 All of these live in `src/config/site.ts` or `src/content/`.
 
-- **Form delivery** (`forms.contactEndpoint`, `forms.demoEndpoint`): both are empty. The forms validate input but
-  tell the visitor plainly that nothing has been sent. Set each to an endpoint that accepts a JSON POST (your API,
-  a CRM webhook or a form service).
+- **Form delivery**: not connected. See [Form delivery](#form-delivery) below.
 - **Contact details** (`contact`): phone and email are empty and hidden. Add genuine details; they then appear
   in the footer, on the contact page and in the form fallback messages.
 - **Social links** (`social`): empty and hidden until added.
 - **App login** (`appLoginUrl`): empty, so "Log in" goes to a support enquiry.
 - **Site URL** (`siteUrl`): used for canonical URLs, Open Graph and the sitemap. Change it when a custom domain is live.
-- **Integration statuses** (`content/integrations.ts`): every named third party is `enquire`. The DealerOps
-  stock feed, custom domains and website enquiry forms are marked `available` and must be confirmed.
+- **Integration statuses** (`content/integrations.ts`): every entry is currently `enquire`, because none has
+  been confirmed as live. Change a status there and it updates the integrations directory, the homepage strip
+  and the StockSync page. Only use `available` for a connection that works today.
 - **Module availability** (`content/features.ts → availability`): blank means no label. Set e.g.
   `'In development'` for anything not live yet.
 - **Pricing** (`content/pricing.ts`): packages and the comparison are illustrative; no prices are shown.
 - **Legal pages**: there are no privacy policy or terms pages yet. Add them before collecting form submissions.
 
+## Form delivery
+
+The Contact and Book a Demo forms POST JSON to an endpoint you provide. Until one is set, each form shows a note
+saying online submission is not switched on, still validates input, and on submit says plainly that nothing was
+sent. It never shows a success message unless the endpoint returned a 2xx status.
+
+**To connect them on Vercel:** Project → Settings → Environment Variables, add
+
+| Variable | Form |
+| --- | --- |
+| `VITE_CONTACT_FORM_ENDPOINT` | Contact (`/contact`) |
+| `VITE_DEMO_FORM_ENDPOINT` | Book a Demo (`/book-a-demo`) |
+
+then redeploy (the values are baked in at build time). You can instead hard-code them in `forms` in
+`src/config/site.ts`.
+
+**The endpoint must:**
+
+- accept `POST` with `Content-Type: application/json`, from the site's origin (send CORS headers if it is on
+  another domain);
+- return a 2xx status only once the submission has been stored or forwarded, and a non-2xx status otherwise;
+- respond within 15 seconds (`forms.timeoutMs`), after which the visitor is told it failed;
+- discard submissions where `_honeypot` is not empty (a hidden anti-spam field);
+- validate the fields again on the server, as browser validation can be bypassed.
+
+Example payloads:
+
+```json
+{ "form": "contact", "name": "…", "dealership": "…", "email": "…", "phone": "…", "enquiry": "General enquiry",
+  "stock": "…", "message": "…", "_honeypot": "", "submittedAt": "2026-01-01T09:00:00.000Z", "page": "/contact" }
+
+{ "form": "demo", "name": "…", "dealership": "…", "email": "…", "phone": "…", "website": "…", "stock": "…",
+  "software": "…", "info": "…", "modules": ["Complete DMS"], "_honeypot": "", "submittedAt": "…", "page": "/book-a-demo" }
+```
+
+Suitable targets include a Vercel serverless function that emails or stores the request, a CRM's inbound webhook,
+or a hosted form service that accepts JSON. Publish a privacy policy before switching submissions on.
+
 ## Content rules
 
 The site avoids invented testimonials, customers, partnerships, prices, statistics, response times and contact
-details. Product screens and example websites are labelled as illustrative and use fictional dealerships.
+details. Product screens and example websites are labelled as illustrative and use fictional dealerships. Module pages
+carry a note that availability varies by module and package; capability copy uses "designed to" wording where
+a feature has not been confirmed as live.
 The finance pages state that DealerOps does not arrange finance or hold FCA authorisation, and the warranty
 pages state that voluntary warranties do not replace statutory rights.
 

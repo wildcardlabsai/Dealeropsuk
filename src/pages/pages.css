@@ -245,7 +245,7 @@
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: var(--blue);
+  color: var(--blue-600);
 }
 .frow__num svg {
   width: 1.6rem;
@@ -401,4 +401,48 @@
 }
 .prose .ticks {
   margin-top: 1.4rem;
+}
+
+/* ---------- Platform: closer look ---------- */
+.pl-closer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  margin-top: 2.6rem;
+}
+.pl-closer h3 {
+  margin: 1.1rem 0 0.4rem;
+  font-size: 1.15rem;
+  color: #fff;
+}
+.pl-closer p {
+  margin: 0 0 0.9rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #9fb2c6;
+}
+@media (max-width: 1023px) {
+  .pl-closer {
+    grid-template-columns: 1fr;
+  }
+}
+
+.status-note {
+  display: flex;
+  gap: 0.6rem;
+  max-width: 52rem;
+  margin: 2.4rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.status-note svg {
+  flex: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin-top: 0.15rem;
+  color: var(--blue);
+}
+.status-note--top {
+  margin: 0 0 3.5rem;
 }

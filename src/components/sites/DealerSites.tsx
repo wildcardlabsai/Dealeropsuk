@@ -39,7 +39,7 @@ function PremiumSite() {
     ['BMW M4 Competition', '2022 · 9,800 miles', '£61,995', '/images/car-bmw-m4.webp'],
   ]
   return (
-    <div className="ds ds-prem">
+    <div className="ds ds-prem" aria-hidden="true">
       <nav className="ds-prem__nav">
         <span>Collection</span>
         <span>Sell your car</span>
@@ -86,7 +86,7 @@ function TraditionalSite() {
     ['Audi A6 Avant', '2018 · 61,800 mi · Diesel', '£16,750', '/images/car-audi-rs.webp'],
   ]
   return (
-    <div className="ds ds-trad">
+    <div className="ds ds-trad" aria-hidden="true">
       <div className="ds-trad__top">
         <span>Open today 9am – 6pm</span>
         <span>Part-exchange welcome · Finance available</span>
@@ -144,7 +144,7 @@ function PerformanceSite() {
     ['Chevrolet Camaro SS', '£38,995', '/images/car-camaro.webp'],
   ]
   return (
-    <div className="ds ds-perf">
+    <div className="ds ds-perf" aria-hidden="true">
       <nav className="ds-perf__nav">
         <b>
           APEX<i>/</i>PERFORMANCE
